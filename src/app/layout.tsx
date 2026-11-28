@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { Atkinson_Hyperlegible, Courier_Prime } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import { SCRIPT_TEMA } from "@/lib/tema";
 import { SITE_URL } from "@/conteudo/site";
 import { PassarUtm } from "@/components/estrutura/PassarUtm";
 import { MiraCad } from "@/components/estrutura/MiraCad";
+import { Estatisticas } from "@/components/estrutura/Estatisticas";
 import { Cabecalho } from "@/components/estrutura/Cabecalho";
 import { Rodape } from "@/components/estrutura/Rodape";
 import "./globals.css";
@@ -32,7 +32,7 @@ export default function Raiz({ children }: { children: React.ReactNode }) {
         <Rodape />
         <PassarUtm />
         <MiraCad />
-        <Analytics />
+        <Estatisticas />
       </body>
     </html>
   );

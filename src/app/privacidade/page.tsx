@@ -8,7 +8,7 @@ const SECCOES: { t: string; p: string[] }[] = [
   { t: "2. Que dados tratamos", p: [
     "Quando marcas uma conversa, o Cal.com recolhe o que escreves no formulário de marcação: o teu nome, o teu email e as respostas às perguntas que lá estiverem.",
     "Quando nos escreves por email, tratamos o que nos envias.",
-    "Para contar visitas usamos o Vercel Web Analytics, que não usa cookies nem guarda quem és.",
+    "Para contar visitas usamos o Vercel Web Analytics, que não usa cookies nem guarda quem és. Antes de contar, tiramos do endereço os parâmetros (por exemplo, os que vêm dos anúncios), para não ficar nada que identifique o clique.",
     "Se mudares para ecrã escuro ou claro, o browser guarda essa escolha (e só essa) no teu aparelho, para a próxima visita abrir igual. Não guarda mais nada.",
   ] },
   { t: "3. Para quê, e com que base legal", p: [
@@ -20,7 +20,11 @@ const SECCOES: { t: string; p: string[] }[] = [
     "Com o Cal.com, que gere a agenda das marcações. O Cal.com é uma empresa dos Estados Unidos e trata os dados nos Estados Unidos, ao abrigo do Quadro de Privacidade de Dados UE-EUA e, quando este não se aplica, das cláusulas contratuais-tipo da União Europeia (cal.com/privacy, lido a 28/11/2026).",
     "Com a Vercel, onde o site está alojado e que conta as visitas sem cookies. A Vercel é uma empresa dos Estados Unidos e pode tratar dados, como o endereço IP, nos Estados Unidos, ao abrigo do Quadro de Privacidade de Dados UE-EUA ou de cláusulas contratuais-tipo (vercel.com/legal/privacy-policy, lido a 28/11/2026).",
     "Se chegares por um anúncio, o botão de marcar passa ao Cal.com a origem do anúncio (por exemplo, utm_source), sem nenhum dado teu.",
-    "Não vendemos nem cedemos dados a mais ninguém.",
+    "Com a Cal Video, a videochamada do próprio Cal.com, quando a conversa é feita por lá.",
+    "Com o fornecedor de email do domínio dmcad.pt, por onde passam os emails que nos envias.",
+    "Se passares a ser cliente, com o programa de faturação e o contabilista da Luckytarget, para emitir e guardar as faturas.",
+    "A página de marcação do Cal.com pode guardar cookies próprios; isso é explicado na política do Cal.com.",
+    "Não vendemos dados a ninguém.",
   ] },
   { t: "5. Quanto tempo guardamos", p: [
     "Os dados de quem marca uma conversa ou nos escreve, e não chega a ser cliente, guardam-se durante 12 meses depois do último contacto e depois apagam-se.",

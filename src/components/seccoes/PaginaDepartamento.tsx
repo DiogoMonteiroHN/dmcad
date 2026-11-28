@@ -31,7 +31,7 @@ export function PaginaDepartamento({ d }: { d: Departamento }) {
               </a>
             ) : null}
             {belessa ? (
-              <span className="w-full text-[15px] text-tinta-suave">A conversa não custa nada. O preço da ajuda a começar vem na proposta.</span>
+              <span className="w-full text-[15px] text-tinta-suave">A conversa não custa nada. O preço da ajuda a começar vem na proposta. O link de adesão leva o código da DMCAD, para a HN saber que vieste por aqui.</span>
             ) : (
               <span className="text-[15px] text-tinta-suave">{NOTA_MARCAR}</span>
             )}
