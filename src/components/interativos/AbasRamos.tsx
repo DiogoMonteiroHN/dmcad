@@ -1,0 +1,44 @@
+"use client";
+
+import { useRef, useState, type KeyboardEvent } from "react";
+import Link from "next/link";
+import type { Ramo } from "@/conteudo/ramos";
+import "./interativos.css";
+
+export function AbasRamos({ ramos }: { ramos: Ramo[] }) {
+  const [ativo, setAtivo] = useState(0);
+  const abas = useRef<(HTMLButtonElement | null)[]>([]);
+  const ramo = ramos[ativo];
+
+  function teclas(e: KeyboardEvent) {
+    const passo = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (!passo) return;
+    e.preventDefault();
+    const novo = (ativo + passo + ramos.length) % ramos.length;
+    setAtivo(novo);
+    abas.current[novo]?.focus();
+  }
+
+  return (
+    <div className="flex flex-col gap-0">
+      <div role="tablist" aria-label="O teu ramo" className="flex flex-wrap gap-x-7 gap-y-1 border-b border-linha" onKeyDown={teclas}>
+        {ramos.map((r, i) => (
+          <button key={r.id} ref={(el) => { abas.current[i] = el; }} type="button" role="tab" id={`aba-${r.id}`} aria-selected={i === ativo} aria-controls="painel-ramo" tabIndex={i === ativo ? 0 : -1} className="aba" onClick={() => setAtivo(i)}>
+            {r.nome}
+          </button>
+        ))}
+      </div>
+      <div role="tabpanel" id="painel-ramo" aria-labelledby={`aba-${ramo.id}`} className="flex flex-wrap">
+        <div className="flex flex-[1_1_300px] flex-col gap-3 border border-linha p-6">
+          <span className="font-mono text-[16px] font-bold text-tinta">Hoje</span>
+          {ramo.antes.map((t) => <p key={t} className="m-0 text-[17px]">{t}</p>)}
+        </div>
+        <div data-cor="verde" className="flex flex-[1_1_300px] flex-col gap-3 p-6">
+          <span className="font-mono text-[16px] font-bold text-tinta">Depois</span>
+          {ramo.depois.map((t) => <p key={t} className="m-0 text-[17px]">{t}</p>)}
+          <Link href={ramo.destino} className="mt-2 inline-flex min-h-11 items-center">Ver como se faz</Link>
+        </div>
+      </div>
+    </div>
+  );
+}
