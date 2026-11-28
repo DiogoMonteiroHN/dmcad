@@ -182,10 +182,12 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 11. Código de revendedor da DMCAD no Belessa (criado pelo Diogo em `/admin/revendedores`) e preço da ajuda a começar.
     Confirmar que a adesão com `?convite=` já liga a casa ao revendedor: a 21/10/2026 ainda não ligava
     (`Belessa-v2/docs/desenho/modulo-belessa-no-hub.md`, «O link do revendedor só funciona quando o `/aderir` escrever»).
-12. Faixa de confiança HN: o Diogo indicou hnhitnails.pt e academy.hnhitnails.pt (28/11/2026), mas a 28/11/2026 esses
-    endereços não respondiam a partir do ambiente de construção (o proxy devolveu 502), e hnhitnails.com e
-    academy.hnhitnails.com responderam 200. Confirmar o domínio certo; se entram números e quais (tirados da base com
-    `select`, citados).
+12. Faixa de confiança HN: ligações confirmadas pelo Diogo (28/11/2026): **www.hnhitnails.com** (loja «Hit Nails») e
+    **academy.hnhitnails.com** («HN Hit Nails Academy»). Factos lidos nesses sites a 28/11/2026 (WebFetch), por escolher
+    com o Diogo antes de usar: «Desde 2008» (academia, início) contra «desde 2010» (academia, rodapé) e «desde 2015» (loja,
+    rodapé) — contradizem-se; «30.000+ alunas formadas», «25+ academias» (pode incluir franquias, que não se nomeiam);
+    «mais de 150 pontos de distribuição» (loja, /quem-somos); selos em imagem DGERT, SGS ISO 9001, PME Líder 2023 (não
+    verificados em registos oficiais). Nenhum destes números entra sem o OK do Diogo.
 
 ## 12. Deixado ao construtor
 
