@@ -10,7 +10,8 @@
     "test": "vitest run",
     "tipos": "tsc --noEmit",
     "verificar": "npm run tipos && npm run lint && npm test && npm run build",
-    "postbuild": "node scripts/sem-pendentes.mjs && node scripts/sem-terceiros.mjs"
+    "postbuild": "node scripts/sem-pendentes.mjs && node scripts/sem-terceiros.mjs",
+    "ecra": "NO_PROXY=localhost,127.0.0.1 node testes/ecra.spec.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
