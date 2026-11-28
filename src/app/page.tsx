@@ -13,6 +13,7 @@ import { Fecho } from "@/components/seccoes/Fecho";
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { PERGUNTAS } from "@/conteudo/perguntas";
 import { jsonLd } from "@/lib/json-ld";
+import { DesenhoPeca, DesenhoPrograma, DesenhoRede, Fio } from "@/components/planta/Desenhos";
 import { EscolhaProvider } from "@/components/escolha/EscolhaProvider";
 
 export default function Inicio() {
@@ -21,16 +22,28 @@ export default function Inicio() {
       <EscolhaProvider>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd()) }} />
       <Abertura />
-      <div className="mx-auto flex max-w-[1120px] flex-col gap-4 px-6 pb-24">
-        <Secretaria />
-        <LigacaoHN />
+      <div className="com-fio">
+        <Fio />
+        <div className="mx-auto flex max-w-[1120px] flex-col gap-4 px-6 pb-16">
+          <Secretaria />
+          <LigacaoHN />
+        </div>
+        <div className="mx-auto max-w-[1120px] px-6 pb-20">
+          <DesenhoRede />
+        </div>
+        <Frases />
+        <div className="mx-auto max-w-[1120px] px-6 pb-20">
+          <DesenhoPrograma />
+        </div>
+        <Departamentos />
+        <div className="mx-auto -mt-12 max-w-[1120px] px-6 pb-20">
+          <BotaoMarcar />
+        </div>
+        <div className="mx-auto max-w-[1120px] px-6 pb-10">
+          <DesenhoPeca />
+        </div>
+        <Impressao3D />
       </div>
-      <Frases />
-      <Departamentos />
-      <div className="mx-auto -mt-12 max-w-[1120px] px-6 pb-24">
-        <BotaoMarcar />
-      </div>
-      <Impressao3D />
       <ComoPodiaSer />
       <Belessa />
       <ComoTrabalho />

@@ -47,6 +47,19 @@ const browser = await chromium.launch();
   await ctx.close();
 }
 
+{
+  const ctx = await browser.newContext({ viewport: { width: 1180, height: 800 } });
+  const p = await ctx.newPage();
+  await p.goto(BASE + "/");
+  const offset = () => p.$eval('svg[aria-label^="Planta da rede"] .traco', (t) => parseFloat(getComputedStyle(t).strokeDashoffset));
+  const antes = await offset();
+  await p.$eval('svg[aria-label^="Planta da rede"]', (s) => s.scrollIntoView({ block: "center" }));
+  await p.waitForTimeout(400);
+  const depois = await offset();
+  verificar(antes > 0.5 && depois < antes, `o desenho da rede avança com o scroll (${antes} → ${depois})`);
+  await ctx.close();
+}
+
 await browser.close();
 if (falhas.length) { console.error(`\n${falhas.length} falha(s).`); process.exit(1); }
 console.log("\nTodos os testes de ecrã passaram.");

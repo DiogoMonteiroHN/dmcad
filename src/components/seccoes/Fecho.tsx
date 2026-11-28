@@ -1,6 +1,7 @@
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { ComChavetas } from "@/components/marca/ComChavetas";
 import { TITULO_FECHO } from "@/conteudo/site";
+import { Assinatura } from "@/components/planta/Desenhos";
 
 export function Fecho() {
   return (
@@ -12,6 +13,7 @@ export function Fecho() {
         <p className="m-0 max-w-[52ch] text-[20px] leading-[1.6]">Marca 30 minutos por videochamada. Contas-me o que te ocupa o dia e eu digo-te, com franqueza, se te posso ajudar.</p>
         <BotaoMarcar />
         <p className="m-0 text-[15px] text-tinta-suave">Escolhes a hora no Cal.com, numa página à parte.</p>
+        <Assinatura />
       </div>
     </section>
   );

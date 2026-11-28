@@ -1,0 +1,33 @@
+.com-fio { position: relative; }
+.fio { position: absolute; top: 0; bottom: 0; left: max(11px, calc(50% - 560px + 11px)); width: 2px; background: var(--tinta); pointer-events: none; transform-origin: top; }
+.planta { display: block; width: calc(100% + 13px); max-width: 1000px; height: auto; margin-left: -13px; overflow: visible; }
+.planta .traco, .planta .cota line { fill: none; stroke: var(--tinta); stroke-width: 2; }
+.planta .cota line { stroke: var(--tinta-suave); stroke-width: 1; }
+.planta text { fill: var(--tinta-suave); font: 400 15px var(--font-mono); }
+.planta .caneta { fill: var(--chaveta); }
+.assinatura { max-width: 640px; margin-left: 0; width: 100%; }
+.assinatura .traco-texto { font: 700 160px/1 var(--font-mono); fill: var(--tinta); stroke: var(--tinta); stroke-width: 2; }
+.assinatura .ch-t { fill: var(--chaveta); stroke: var(--chaveta); }
+.assinatura .cursor-t { fill: var(--cursor); stroke: var(--cursor); }
+
+/* No telemóvel o desenho encolhe para um terço: sem rótulos (estão no aria-label) e com traço mais grosso. */
+@media (max-width: 640px) {
+  .planta:not(.assinatura) text { display: none; }
+  .planta .traco { stroke-width: 4; }
+  .assinatura .cota text { font-size: 28px; }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fio { animation: crescer linear both; animation-timeline: scroll(root); }
+    .planta .traco { stroke-dasharray: 1; animation: tracar linear both; animation-timeline: view(); animation-range: entry 15% cover 50%; }
+    .planta text { animation: surgir-texto linear both; animation-timeline: view(); animation-range: cover 35% cover 50%; }
+    .planta .caneta { animation: caneta linear both; animation-timeline: view(); animation-range: entry 15% cover 50%; }
+    .assinatura .traco-texto { stroke-dasharray: 900; animation: assinar linear both; animation-timeline: view(); animation-range: entry 10% cover 45%; }
+    @keyframes crescer { from { transform: scaleY(0); } }
+    @keyframes tracar { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes surgir-texto { from { opacity: 0; } }
+    @keyframes caneta { 0%, 90% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes assinar { 0% { stroke-dashoffset: 900; fill-opacity: 0; } 70% { stroke-dashoffset: 0; fill-opacity: 0; } 100% { stroke-dashoffset: 0; fill-opacity: 1; } }
+  }
+}
