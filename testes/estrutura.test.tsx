@@ -48,7 +48,7 @@ describe("estrutura", () => {
 
   it("o rodapé identifica a Luckytarget e liga ao que é obrigatório", () => {
     const html = renderToStaticMarkup(<Rodape />);
-    expect(html).toContain('href="mailto:diogo.monteiro@hnhitnails.com"');
+    expect(html).toContain('href="mailto:ola@dmcad.pt"');
     expect(html).toContain('href="tel:+351927243450"');
     for (const t of ["Luckytarget, Lda.", "508 725 607", 'href="/privacidade"', "https://www.livroreclamacoes.pt", "https://www.hnhitnails.com", "https://academy.hnhitnails.com"]) {
       expect(html).toContain(t);

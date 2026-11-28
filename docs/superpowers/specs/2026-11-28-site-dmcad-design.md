@@ -167,7 +167,7 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
   selos; nunca franquias nem formadoras.
 - Visual: mais cor (blocos do campino), sem cara de IA, explicações em linguagem simples.
 - Marcações no Cal.com, aceitando que os dados são tratados nos EUA (Quadro de Privacidade UE-EUA e cláusulas-tipo, cal.com/privacy lido a 28/11/2026).
-- Contactos: diogo.monteiro@hnhitnails.com, +351 927 243 450; preço só na proposta depois da conversa; apoio por mensalidade opcional ou à hora; resposta no mesmo dia útil; dados das aplicações num servidor na UE, em nome do cliente, cópia diária; código de revendedor ZHRPW6TUDM.
+- Contactos: ola@dmcad.pt (desde 28/11/2026; antes diogo.monteiro@hnhitnails.com), +351 927 243 450; preço só na proposta depois da conversa; apoio por mensalidade opcional ou à hora; resposta no mesmo dia útil; dados das aplicações num servidor na UE, em nome do cliente, cópia diária; código de revendedor ZHRPW6TUDM.
 - Política de privacidade publicada sem revisão por advogado (Diogo, 28/11/2026: «aceito publicar como está»).
 
 ## 11. Em aberto (só o Diogo pode responder)
