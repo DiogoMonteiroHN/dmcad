@@ -6,7 +6,7 @@ export const PERGUNTAS: Pergunta[] = [
   { p: "Não percebo nada de informática. Isto é para mim?", r: "É. Explico sem palavras técnicas e só avançamos quando perceberes o que vais receber." },
   { p: "Quanto custa?", r: "Depende do trabalho. A conversa não custa nada e, depois dela, recebes a proposta com o preço antes de eu começar." },
   { p: "Vens ao local?", r: "Sim, nos distritos de Santarém e Lisboa. O resto faz-se por videochamada, para todo o país." },
-  { p: "Em quanto tempo me respondes?", r: pendente("tempo de resposta") },
+  { p: "Em quanto tempo me respondes?", r: "No mesmo dia útil." },
   { p: "Tenho de deixar os programas que já uso?", r: "Nem sempre. Muitas vezes o melhor é ligar o que já tens." },
   { p: "A IA vai substituir alguém da equipa?", r: "Não. Tira-lhes o trabalho repetido, para terem tempo para os clientes. As decisões continuam a ser vossas." },
   { p: "Onde ficam os dados da minha empresa?", r: pendente("onde ficam guardados e que cópias de segurança se fazem") },
