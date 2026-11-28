@@ -1,4 +1,4 @@
-export const SITE_URL = "https://dmcad.pt";
+export const SITE_URL = "https://www.dmcad.pt";
 export const CAL_URL = "https://cal.com/d/uTLBJxQWZo7dMsCJWyD6nq/30min";
 export const EMAIL = "diogo.monteiro@hnhitnails.com";
 export const TELEFONE = "+351 927 243 450";
