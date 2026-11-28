@@ -48,3 +48,5 @@ a:hover { color: var(--chaveta); }
 a.botao, a.botao:hover { color: var(--sobre-acao); }
 a.botao:hover { text-decoration: underline; text-underline-offset: 4px; }
 .botao-pequeno { font-size: 16px; padding: 10px 16px; white-space: nowrap; }
+
+.dep[data-escolhido] { outline: 3px solid var(--chaveta); outline-offset: -8px; }

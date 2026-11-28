@@ -3,10 +3,20 @@
 import { useRef, useState, type KeyboardEvent } from "react";
 import Link from "next/link";
 import type { Ramo } from "@/conteudo/ramos";
+import { useEscolha } from "@/components/escolha/EscolhaProvider";
+import { ramoDaEscolha } from "@/lib/escolha";
 import "./interativos.css";
 
 export function AbasRamos({ ramos }: { ramos: Ramo[] }) {
   const [ativo, setAtivo] = useState(0);
+  const { escolha } = useEscolha();
+  const [escolhaVista, setEscolhaVista] = useState(escolha);
+  if (escolha !== escolhaVista) {
+    // A escolha do terminal muda o ramo mostrado (ajuste de estado durante o render, padrão do React).
+    setEscolhaVista(escolha);
+    const i = escolha ? ramos.findIndex((r) => r.id === ramoDaEscolha(escolha)) : -1;
+    if (i >= 0) setAtivo(i);
+  }
   const abas = useRef<(HTMLButtonElement | null)[]>([]);
   const ramo = ramos[ativo];
 

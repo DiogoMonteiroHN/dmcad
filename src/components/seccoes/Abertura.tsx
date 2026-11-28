@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { ComChavetas } from "@/components/marca/ComChavetas";
 import { APRESENTACAO, NOTA_MARCAR, O_QUE_FACO, TITULO_ABERTURA } from "@/conteudo/site";
+import { TerminalEscolha } from "@/components/escolha/TerminalEscolha";
 import "./abertura.css";
 
 export function Abertura() {
@@ -20,6 +21,7 @@ export function Abertura() {
         <p className="m-0 text-[15px] text-tinta-suave">{NOTA_MARCAR}</p>
       </div>
       <p className="m-0 max-w-[62ch] text-[17px] leading-[1.6] text-tinta-suave">{O_QUE_FACO}</p>
+      <TerminalEscolha />
     </section>
   );
 }

@@ -13,10 +13,12 @@ import { Fecho } from "@/components/seccoes/Fecho";
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { PERGUNTAS } from "@/conteudo/perguntas";
 import { jsonLd } from "@/lib/json-ld";
+import { EscolhaProvider } from "@/components/escolha/EscolhaProvider";
 
 export default function Inicio() {
   return (
     <main>
+      <EscolhaProvider>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd()) }} />
       <Abertura />
       <div className="mx-auto flex max-w-[1120px] flex-col gap-4 px-6 pb-24">
@@ -35,6 +37,7 @@ export default function Inicio() {
       <QuemSou />
       <Perguntas lista={PERGUNTAS} />
       <Fecho />
+      </EscolhaProvider>
     </main>
   );
 }
