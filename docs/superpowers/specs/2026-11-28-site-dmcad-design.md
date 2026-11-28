@@ -1,6 +1,6 @@
 # Site da DMCAD — documento do projeto
 
-Data: 28/11/2026 · Dono: Diogo Monteiro · Estado: **rascunho, à espera de aprovação**
+Data: 28/11/2026 · Dono: Diogo Monteiro · Estado: **aprovado pelo Diogo a 28/11/2026**
 
 Mockup de referência (versão 6): https://claude.ai/artifact/4gfVC994Xt37NRiqdk2N6c
 (ficheiro de origem: `Main.dc.html` do canvas). Sistema de design: https://claude.ai/artifact/CHxu2ajnF736NwZQcRpvAZ

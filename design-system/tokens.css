@@ -1,0 +1,102 @@
+/* DMCAD — generated from tokens.json */
+:root, [data-theme="campino"] {
+  --encarnado: #c8102e; /* Cor de marca: o colete do campino. Chavetas e botões no tema claro; em blocos de cor em qualquer tema. */
+  --verde-barrete: #1e5631; /* Cor de marca: o barrete do campino. Cursor do logótipo e confirmações no tema claro. */
+  --azul-calcao: #1b2a4a; /* Cor de marca: os calções do campino. Texto e logótipo no tema claro. */
+  --creme: #f7f3ea; /* Cor de marca: a camisa do campino. Fundo do tema claro. */
+  --ambar: #ffb000; /* Cor de marca: o fósforo dos ecrãs antigos. Texto e botões no tema escuro. Nunca como texto sobre fundo claro. */
+  --ambar-claro: #ffd580; /* Âmbar suave: texto longo, chavetas e cursor no tema escuro. */
+  --ambar-escuro: #c98a00; /* Âmbar apagado: texto secundário no tema escuro (6:1 sobre ambar-fundo). */
+  --ambar-fundo: #1a1208; /* Fundo do tema escuro: ecrã apagado. */
+  --fundo: var(--creme); /* Fundo da página. */
+  --fundo-elevado: #fffdf8; /* Cartões e caixas sobre o fundo. */
+  --tinta: var(--azul-calcao); /* Logótipo, títulos e linhas de terminal sobre fundo. */
+  --tinta-texto: var(--azul-calcao); /* Texto corrido e parágrafos longos sobre fundo. */
+  --tinta-suave: #4a5670; /* Texto secundário, legendas e comentários // sobre fundo (pelo menos 6:1 nos dois temas). */
+  --chaveta: var(--encarnado); /* As chavetas do logótipo e a palavra-chave entre chavetas numa frase. */
+  --cursor: var(--verde-barrete); /* O cursor _ do logótipo e o ok das linhas de terminal. */
+  --acao: var(--encarnado); /* Fundo dos botões e ligações principais. */
+  --sobre-acao: #ffffff; /* Texto dentro dos botões, sobre acao. */
+  --linha: #dcd5c6; /* Linhas divisórias e contornos de cartões. Decorativo, nunca texto. */
+}
+[data-theme="ambar"] {
+  --fundo: var(--ambar-fundo);
+  --fundo-elevado: #241a0c;
+  --tinta: var(--ambar);
+  --tinta-texto: var(--ambar-claro);
+  --tinta-suave: var(--ambar-escuro);
+  --chaveta: var(--ambar-claro);
+  --cursor: var(--ambar-claro);
+  --acao: var(--ambar);
+  --sobre-acao: var(--ambar-fundo);
+  --linha: #3a2a12;
+}
+:root {
+  --espaco-1: 4px; /* Entre uma chaveta e a palavra; ajustes finos. */
+  --espaco-2: 8px; /* Entre linhas de terminal e itens próximos. */
+  --espaco-3: 16px; /* Espaço interior de botões e entre elementos de um cartão. */
+  --espaco-4: 24px; /* Espaço interior de cartões. */
+  --espaco-5: 40px; /* Entre secções dentro de uma página ou post. */
+  --espaco-6: 64px; /* Margens de página e de posts. */
+  --raio-0: 0px; /* Caixas de terminal e blocos de cor: cantos retos, como um ecrã antigo. */
+  --raio-1: 4px; /* Etiquetas e campos. */
+  --raio-2: 10px; /* Botões e cartões. */
+  --font-mono: "Courier Prime", "Courier New", monospace;
+  --font-texto: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --text-logotipo: 700 64px/1 var(--font-mono); /* Só o logótipo. */
+  --text-titulo-1: 700 40px/1.1 var(--font-mono); /* Título principal de página ou de post. */
+  --text-titulo-2: 700 28px/1.2 var(--font-mono); /* Títulos de secção. */
+  --text-terminal: 400 15px/1.6 var(--font-mono); /* Linhas de terminal, comentários // e código. */
+  --text-botao: 700 18px/1.2 var(--font-mono); /* Texto de botões: grande e a negrito para contraste em qualquer tema. */
+  --text-corpo: 400 17px/1.6 var(--font-texto); /* Parágrafos e descrições. */
+  --text-corpo-pequeno: 400 14px/1.5 var(--font-texto); /* Legendas, rodapés e notas. */
+}
+.logotipo {
+  font-family: var(--font-mono);
+  font-size: 64px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.titulo-1 {
+  font-family: var(--font-mono);
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.titulo-2 {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.terminal {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.botao {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.corpo {
+  font-family: var(--font-texto);
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo-pequeno {
+  font-family: var(--font-texto);
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}

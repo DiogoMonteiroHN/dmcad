@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>DMCAD — página inicial</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.dm{--encarnado:#C8102E;--verde:#1E5631;--azul:#1B2A4A;--amarelo:#FFB000;--fundo:#F7F3EA;--fundo-elevado:#FFFDF8;--tinta:#1B2A4A;--tinta-texto:#1B2A4A;--tinta-suave:#4A5670;--chaveta:#C8102E;--cursor:#1E5631;--acao:#C8102E;--sobre-acao:#FFFFFF;--linha:#DCD5C6;--mono:"Courier Prime","Courier New",monospace;--texto:"Atkinson Hyperlegible",system-ui,sans-serif}
+[data-theme="ambar"]{--fundo:#1A1208;--fundo-elevado:#241A0C;--tinta:#FFB000;--tinta-texto:#FFD580;--tinta-suave:#C98A00;--chaveta:#FFD580;--cursor:#FFD580;--acao:#FFB000;--sobre-acao:#1A1208;--linha:#3A2A12}
+.dm{background:var(--fundo);color:var(--tinta-texto);transition:background-color .6s ease,color .6s ease}
+.dm [data-cor]{background:var(--bloco);color:var(--tinta-texto)}
+[data-cor="encarnado"]{--bloco:#C8102E;--tinta:#FFFFFF;--tinta-texto:#FFFFFF;--tinta-suave:#FFE3E7;--chaveta:#FFD580;--cursor:#FFD580;--linha:#E0596C;--acao:#F7F3EA;--sobre-acao:#C8102E}
+[data-cor="azul"]{--bloco:#1B2A4A;--tinta:#F7F3EA;--tinta-texto:#F7F3EA;--tinta-suave:#B9C2D6;--chaveta:#FFB000;--cursor:#FFD580;--linha:#3A4A6E}
+[data-cor="verde"]{--bloco:#1E5631;--tinta:#F7F3EA;--tinta-texto:#F7F3EA;--tinta-suave:#CFE3D5;--chaveta:#FFD580;--cursor:#FFD580;--linha:#3C7350}
+[data-cor="ambar"]{--bloco:#FFB000;--tinta:#1A1208;--tinta-texto:#1A1208;--tinta-suave:#4A3200;--chaveta:#1E5631;--cursor:#1E5631;--linha:#C98A00}
+.dm .cartao{--tinta:#1B2A4A;--tinta-texto:#1B2A4A;--tinta-suave:#4A5670;--chaveta:#C8102E;--cursor:#1E5631;--linha:#DCD5C6;--fundo:#F7F3EA;--fundo-elevado:#FFFDF8;background:#FFFDF8;color:#1B2A4A}
+.dm a{color:var(--tinta)}
+.dm a:hover{color:var(--chaveta)}
+.dm a:focus-visible,.dm button:focus-visible,.dm svg:focus-visible,.dm .palco:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.ch{color:var(--chaveta)}
+.ok{color:var(--cursor);font-weight:700}
+.pisca{animation:pisca 1.05s steps(1) infinite}
+@keyframes pisca{0%{opacity:1}50%{opacity:0}}
+.escreve{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;animation:escrever 1.1s steps(15) both}
+@keyframes escrever{from{width:0}}
+.l1{width:15ch}
+.l2{width:15ch;animation-delay:1.3s}
+.cursor-titulo{animation:pisca 1.05s steps(1) infinite,surgir .01s 2.4s both}
+@keyframes surgir{from{opacity:0}to{opacity:1}}
+.botao{display:inline-flex;align-items:center;font:700 18px/1.2 var(--mono);background:var(--acao);color:var(--sobre-acao);border:2px solid var(--acao);border-radius:10px;padding:16px 24px;text-decoration:none;cursor:pointer}
+.dm a.botao{color:var(--sobre-acao)}
+.dm a.botao:hover{color:var(--sobre-acao);background:transparent;color:var(--acao)}
+.margem{flex:1 1 200px;max-width:260px;display:flex;flex-direction:column;gap:10px}
+.corpo{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.nota-m{font:400 15px/1.6 var(--mono);color:var(--tinta-suave);margin:0}
+.mesa{position:relative;height:440px;border:1px solid var(--linha);background:var(--fundo-elevado);overflow:hidden}
+.nota{position:absolute;width:min(420px,64%);box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--tinta);font:400 15px/1.3 var(--mono);white-space:nowrap;animation:arrumar 10s ease-in-out infinite both;animation-delay:var(--d)}
+@keyframes arrumar{0%,16%{left:var(--x0);top:var(--y0);transform:rotate(var(--r0));background-color:var(--c0);color:var(--t0);border-color:var(--c0)}38%,86%{left:5%;top:var(--y1);transform:rotate(0deg);background-color:var(--fundo);color:var(--tinta);border-color:var(--tinta)}100%{left:var(--x0);top:var(--y0);transform:rotate(var(--r0));background-color:var(--c0);color:var(--t0);border-color:var(--c0)}}
+.nota .ok{opacity:0;animation:okn 10s steps(1) infinite both;animation-delay:var(--d)}
+@keyframes okn{0%{opacity:0}42%{opacity:1}86%{opacity:0}}
+.estado{position:absolute;left:5%;bottom:18px;font:700 16px/1.4 var(--mono);color:var(--tinta);opacity:0;animation:okn 10s steps(1) infinite both;animation-delay:1.2s}
+.fila{display:flex;flex-wrap:wrap;gap:8px 32px;padding:20px 0;border-top:1px solid var(--linha)}
+.fila:last-child{border-bottom:1px solid var(--linha)}
+.fila .diz{flex:1 1 300px;font:400 19px/1.5 var(--texto);margin:0}
+.fila .faz{flex:1 1 300px;font:400 17px/1.6 var(--texto);margin:0;color:var(--tinta-suave)}
+.faixa{display:flex;align-items:baseline;gap:16px;padding:18px 24px;font:700 clamp(24px,3vw,34px)/1.15 var(--mono);color:var(--tinta);margin:0}
+.servico{display:flex;flex-wrap:wrap;gap:32px 48px;padding:32px 0 72px}
+.linha-s{display:flex;gap:10px;align-items:baseline;font:400 17px/1.6 var(--texto);padding:8px 0;border-bottom:1px dashed var(--linha)}
+.linha-s .pontos{flex:1;overflow:hidden;white-space:nowrap;color:var(--tinta-suave);font-family:var(--mono);min-width:16px}
+.linha-s .onde{font:700 15px/1.6 var(--mono);color:var(--tinta);white-space:nowrap}
+.lado{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.lado > .lista{flex:1 1 320px;min-width:0}
+.lado > .figura{flex:1 1 340px;min-width:0}
+.janela{border:1px solid var(--linha);display:flex;flex-direction:column;gap:12px;padding:20px;box-sizing:border-box}
+.passo{border:1px solid var(--linha);padding:14px 16px;display:flex;flex-direction:column;gap:6px;animation:entrar .4s ease both}
+@keyframes entrar{from{opacity:0;transform:translateY(8px)}}
+.falso{display:inline-block;font:700 14px/1 var(--mono);padding:9px 12px;border-radius:10px;border:2px solid var(--tinta);color:var(--tinta)}
+.falso-cheio{background:var(--tinta);color:#FFFDF8}
+.botao-p{align-self:flex-start;font:700 16px/1.2 var(--mono);background:transparent;color:var(--tinta);border:2px solid var(--tinta);border-radius:10px;padding:12px 16px;cursor:pointer;min-height:44px}
+.rede{width:100%;height:auto;display:block;border:1px solid var(--linha)}
+.fio{stroke:#DCD5C6;stroke-width:2;fill:none}
+.pacote{stroke:#1E5631;stroke-width:6;stroke-linecap:round;fill:none;stroke-dasharray:1 400;stroke-dashoffset:0;opacity:0}
+.rede:hover .pacote,.rede:focus .pacote{opacity:1;animation:pacote 2.6s linear infinite}
+@keyframes pacote{from{stroke-dashoffset:0}to{stroke-dashoffset:-200}}
+.no{fill:#F7F3EA;stroke:#1B2A4A;stroke-width:2}
+.rotulo{fill:#1B2A4A;font:400 13px var(--mono)}
+.palco{perspective:900px;width:300px;height:300px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.peca{position:relative;width:150px;height:150px;transform-style:preserve-3d;transform:rotateX(64deg) rotateZ(24deg)}
+.palco:hover .peca,.palco:focus .peca{animation:rodar 18s linear infinite}
+@keyframes rodar{from{transform:rotateX(64deg) rotateZ(24deg)}to{transform:rotateX(64deg) rotateZ(384deg)}}
+.camada{position:absolute;inset:0;border:2px solid var(--tinta)}
+.palco:hover .camada,.palco:focus .camada{animation:imprimir 9s ease both infinite}
+@keyframes imprimir{0%{opacity:0}4%{opacity:1}82%{opacity:1}92%{opacity:0}100%{opacity:0}}
+.base{position:absolute;inset:-46px;border:1px dashed var(--tinta-suave);transform:translateZ(-3px)}
+.aba{font:700 17px/1.2 var(--mono);background:transparent;color:var(--tinta);border:0;border-bottom:3px solid transparent;padding:10px 2px;cursor:pointer;min-height:44px}
+.telefone{width:250px;border:2px solid var(--tinta);border-radius:28px;padding:20px 14px 18px;box-sizing:border-box;background:var(--fundo);display:flex;flex-direction:column;gap:8px}
+.slot{display:flex;gap:8px;align-items:stretch;font:400 12px/1.3 var(--mono);color:var(--tinta-suave);min-height:38px}
+.slot .hora{width:40px;padding-top:6px}
+.slot .bloco{flex:1;border:1px solid var(--tinta);padding:6px 8px;color:var(--tinta)}
+.sms{margin-top:8px;border:2px solid var(--tinta);background:var(--fundo-elevado);padding:10px 12px;font:400 13px/1.4 var(--texto);color:var(--tinta-texto)}
+.etapas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0}
+.etapas li{border-top:3px solid var(--tinta);padding:20px 24px 0 0;display:flex;flex-direction:column;gap:10px}
+.pergunta{padding:22px 0;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:8px 40px}
+.pergunta h3{flex:1 1 280px;margin:0;font:700 19px/1.4 var(--mono);color:var(--tinta)}
+.pergunta p{flex:2 1 360px;margin:0;font:400 17px/1.6 var(--texto)}
+@media (prefers-reduced-motion: reduce){.dm *{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="dm" data-theme="{{tema}}" style="min-height: 100vh; font-family: var(--texto);">
+
+<header style="max-width: 1120px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+<a href="#topo" aria-label="DMCAD, início" style="text-decoration: none; font: 700 28px/1 var(--mono); color: var(--tinta);"><span class="ch">{</span>dm<span class="ch">}</span><span class="pisca" style="color: var(--cursor);">_</span><span style="font-weight: 400; margin-left: 10px;">dmcad</span></a>
+<nav aria-label="Secções" style="display: flex; flex-wrap: wrap; gap: 22px; align-items: center; font: 400 16px/1.6 var(--texto);">
+<a href="#servicos">Serviços</a>
+<a href="#belessa">Trabalho feito</a>
+<a href="#perguntas">Perguntas</a>
+<button type="button" onClick="{{alternar}}" aria-pressed="{{emAmbar}}" style="font: 400 15px/1.6 var(--mono); background: transparent; color: var(--tinta); border: 1px solid var(--linha); border-radius: 4px; padding: 8px 12px; cursor: pointer; min-height: 44px;">{{rotuloTema}}</button>
+</nav>
+</header>
+
+<section id="topo" style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 28px;">
+<h1 style="margin: 0; font: 700 clamp(44px, 8vw, 104px)/1.02 var(--mono); color: var(--tinta);"><span class="escreve l1">Menos papelada.</span><br><span class="escreve l2">Mais <span class="ch">{</span>negócio<span class="ch">}</span>.</span><span class="cursor-titulo" style="color: var(--cursor);">_</span></h1>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: flex-end;">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px; max-width: 62ch;">
+<p style="margin: 0; font: 400 21px/1.55 var(--texto);">Sou o Diogo Monteiro, programador em Glória do Ribatejo. Ajudo micro empresas a gastar menos tempo com papéis, computadores e tarefas que se repetem todos os dias.</p>
+<p style="margin: 0; font: 400 18px/1.6 var(--texto); color: var(--tinta-suave);">Faço programas à medida, ponho a inteligência artificial a tratar do trabalho repetido, monto redes e dou formação. Trabalho por videochamada para todo o país e vou ao local nos distritos de Santarém e Lisboa.</p>
+</div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start;">
+<a class="botao" href="#marcar">Marcar conversa de 30 minutos</a>
+<span style="font: 400 15px/1.5 var(--texto); color: var(--tinta-suave);">É por videochamada e não custa nada.</span>
+</div>
+</div>
+</section>
+
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px 96px;">
+<div class="mesa" role="img" aria-label="Papéis espalhados numa secretária arrumam-se sozinhos numa lista organizada">
+<span style="position: absolute; left: 5%; top: 18px; font: 400 15px/1.4 var(--mono); color: var(--tinta-suave);">// a tua secretária, segunda-feira às 9h00</span>
+<div class="nota" style="--x0: 44%; --y0: 14%; --r0: -9deg; --y1: 14%; --d: 0s; --c0: #C8102E; --t0: #FFFFFF;"><span>fatura nº 23</span><span class="ok">ok</span></div>
+<div class="nota" style="--x0: 3%; --y0: 34%; --r0: 7deg; --y1: 25%; --d: .12s; --c0: #FFB000; --t0: #1A1208;"><span>ligar à D. Rosa</span><span class="ok">ok</span></div>
+<div class="nota" style="--x0: 30%; --y0: 50%; --r0: -14deg; --y1: 36%; --d: .24s; --c0: #1B2A4A; --t0: #F7F3EA;"><span>encomenda de 12 caixas</span><span class="ok">ok</span></div>
+<div class="nota" style="--x0: 8%; --y0: 66%; --r0: 11deg; --y1: 47%; --d: .36s; --c0: #1E5631; --t0: #F7F3EA;"><span>marcação às 15h00</span><span class="ok">ok</span></div>
+<div class="nota" style="--x0: 52%; --y0: 70%; --r0: -5deg; --y1: 58%; --d: .48s; --c0: #FFB000; --t0: #1A1208;"><span>orçamento da oficina</span><span class="ok">ok</span></div>
+<div class="nota" style="--x0: 24%; --y0: 18%; --r0: 4deg; --y1: 69%; --d: .6s; --c0: #C8102E; --t0: #FFFFFF;"><span>pagar ao fornecedor</span><span class="ok">ok</span></div>
+<span class="estado">&gt; papelada arrumada <span class="ok">ok</span></span>
+</div>
+</div>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-wrap: wrap; gap: 24px 48px;">
+<div class="margem">
+<p class="nota-m">// frases que ouço a quem tem uma empresa pequena</p>
+</div>
+<div class="corpo">
+<h2 style="margin: 0; font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--mono); color: var(--tinta);">O que me costumam dizer, e o que eu faço</h2>
+<div>
+<div class="fila"><p class="diz">«Passo as noites a passar papéis para o Excel.»</p><p class="faz">Um programa onde os dados entram uma vez e as contas se fazem sozinhas.</p></div>
+<div class="fila"><p class="diz">«As marcações estão no caderno, no telefone e no WhatsApp.»</p><p class="faz">Marcações pela internet, numa agenda só, com lembrete ao cliente.</p></div>
+<div class="fila"><p class="diz">«Respondo aos mesmos emails todos os dias.»</p><p class="faz">A IA lê, resume e prepara a resposta. Tu aprovas antes de sair.</p></div>
+<div class="fila"><p class="diz">«A internet do escritório cai e ninguém sabe porquê.»</p><p class="faz">Vou ao local, vejo a rede e deixo-a montada como deve ser.</p></div>
+<div class="fila"><p class="diz">«Toda a gente fala de IA e eu não sei por onde começar.»</p><p class="faz">Uma formação com exemplos do teu negócio, ao teu ritmo.</p></div>
+<div class="fila"><p class="diz">«Partiu-se uma peça e já ninguém a vende.»</p><p class="faz">Desenho a peça e imprimo-a em 3D, na madein3d.</p></div>
+</div>
+</div>
+</section>
+
+<section id="servicos" style="max-width: 1120px; margin: 0 auto; padding: 0 24px 40px;">
+<h2 style="margin: 0 0 32px; font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--mono); color: var(--tinta); max-width: 24ch;">O que faço, e o que cada coisa quer dizer</h2>
+
+<h3 class="faixa" data-cor="encarnado">Programas à medida e inteligência artificial</h3>
+<div class="servico">
+<div class="margem">
+<p class="nota-m">// em palavras simples</p>
+<p style="margin: 0; font: 400 16px/1.6 var(--texto);">Um programa à medida é feito para a tua empresa e abre-se no computador ou no telemóvel, como um site. A IA é um assistente que lê, resume e escreve; prepara o trabalho, e quem decide és tu.</p>
+</div>
+<div class="corpo">
+<div class="lado">
+<div class="lista">
+<div class="linha-s"><span>Ficha de clientes num só sítio, em vez de cadernos e folhas soltas</span></div>
+<div class="linha-s"><span>Marcações pela internet, com lembrete ao cliente na véspera</span></div>
+<div class="linha-s"><span>Orçamentos e relatórios preenchidos com os dados que já tens</span></div>
+<div class="linha-s"><span>A IA a ler emails e pedidos e a preparar a resposta</span></div>
+<div class="linha-s"><span>Ligar os programas que já usas, para ninguém escrever duas vezes</span></div>
+<p class="nota-m" style="margin-top: 12px;">// tudo isto faz-se à distância, por videochamada</p>
+</div>
+<div class="figura">
+<div class="janela cartao">
+<span style="font: 400 14px/1.4 var(--mono); color: var(--tinta-suave);">// exemplo: um pedido de orçamento que chega por email</span>
+<div class="passo"><span style="font: 700 14px/1.4 var(--mono); color: var(--tinta);">Chegou um email</span><span style="font: 400 15px/1.5 var(--texto);">«Bom dia, queria saber quanto custam 3 suportes iguais aos do ano passado e se ficam prontos até sexta.»</span></div>
+<sc-if value="{{p2}}" hint-placeholder-val="{{ false }}">
+<div class="passo"><span style="font: 700 14px/1.4 var(--mono); color: var(--tinta);">A IA resumiu</span><span style="font: 400 15px/1.5 var(--texto);">Cliente antigo. Quer 3 suportes. Prazo: sexta.</span></div>
+</sc-if>
+<sc-if value="{{p3}}" hint-placeholder-val="{{ false }}">
+<div class="passo"><span style="font: 700 14px/1.4 var(--mono); color: var(--tinta);">A IA preparou a resposta</span><span style="font: 400 15px/1.5 var(--texto);">«Bom dia! Tenho aqui o pedido do ano passado. Envio-lhe o orçamento ainda hoje.»</span><span style="display: flex; gap: 10px; margin-top: 4px;" aria-hidden="true"><span class="falso falso-cheio">aprovar</span><span class="falso">mudar</span></span></div>
+</sc-if>
+<sc-if value="{{p4}}" hint-placeholder-val="{{ false }}">
+<span class="passo" style="font: 700 15px/1.4 var(--mono); color: var(--tinta);">Aprovaste, e a resposta seguiu. <span class="ok">ok</span></span>
+</sc-if>
+<button type="button" class="botao-p" onClick="{{avancar}}">{{rotuloPasso}}</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<h3 class="faixa" data-cor="azul">Redes, computadores e suporte</h3>
+<div class="servico">
+<div class="margem">
+<p class="nota-m">// em palavras simples</p>
+<p style="margin: 0; font: 400 16px/1.6 var(--texto);">A rede são os cabos, o router e o Wi-Fi que ligam os computadores, a impressora, os pagamentos e a internet. Mal montada, fica tudo lento ou falha sem razão aparente.</p>
+<p class="nota-m">// vou ao local nos distritos de Santarém e Lisboa</p>
+</div>
+<div class="corpo">
+<div class="lado">
+<div class="lista">
+<div class="linha-s"><span>Montar ou refazer a rede do escritório ou da loja</span><span class="pontos" aria-hidden="true">..................................................</span><span class="onde">no local</span></div>
+<div class="linha-s"><span>Wi-Fi para os clientes, à parte da rede da empresa</span><span class="pontos" aria-hidden="true">..................................................</span><span class="onde">no local</span></div>
+<div class="linha-s"><span>Preparar computadores novos e impressoras</span><span class="pontos" aria-hidden="true">..................................................</span><span class="onde">no local</span></div>
+<div class="linha-s"><span>Cópias de segurança automáticas dos ficheiros</span><span class="pontos" aria-hidden="true">..................................................</span><span class="onde">à distância</span></div>
+<div class="linha-s"><span>Ajuda quando alguma coisa pára</span><span class="pontos" aria-hidden="true">..................................................</span><span class="onde">os dois</span></div>
+</div>
+<div class="figura">
+<svg class="rede cartao" tabindex="0" viewBox="0 0 420 300" role="img" aria-label="Esquema de uma rede: o router no centro liga a internet, o computador, a impressora, os pagamentos e o Wi-Fi dos clientes">
+<line class="fio" x1="210" y1="170" x2="210" y2="40"></line>
+<line class="fio" x1="210" y1="170" x2="70" y2="110"></line>
+<line class="fio" x1="210" y1="170" x2="350" y2="110"></line>
+<line class="fio" x1="210" y1="170" x2="70" y2="250"></line>
+<line class="fio" x1="210" y1="170" x2="350" y2="250"></line>
+<line class="pacote" x1="210" y1="40" x2="210" y2="170"></line>
+<line class="pacote" x1="210" y1="170" x2="70" y2="110" style="animation-delay: .5s;"></line>
+<line class="pacote" x1="350" y1="110" x2="210" y2="170" style="animation-delay: 1.1s;"></line>
+<line class="pacote" x1="210" y1="170" x2="70" y2="250" style="animation-delay: 1.6s;"></line>
+<line class="pacote" x1="350" y1="250" x2="210" y2="170" style="animation-delay: .8s;"></line>
+<rect class="no" x="160" y="18" width="100" height="40"></rect><text class="rotulo" x="210" y="43" text-anchor="middle">internet</text>
+<rect class="no" x="170" y="150" width="80" height="40"></rect><text class="rotulo" x="210" y="175" text-anchor="middle">router</text>
+<rect class="no" x="14" y="90" width="112" height="40"></rect><text class="rotulo" x="70" y="115" text-anchor="middle">computador</text>
+<rect class="no" x="294" y="90" width="112" height="40"></rect><text class="rotulo" x="350" y="115" text-anchor="middle">impressora</text>
+<rect class="no" x="14" y="230" width="112" height="40"></rect><text class="rotulo" x="70" y="255" text-anchor="middle">pagamentos</text>
+<rect class="no" x="294" y="230" width="112" height="40"></rect><text class="rotulo" x="350" y="255" text-anchor="middle">Wi-Fi clientes</text>
+</svg>
+<p class="nota-m" style="margin-top: 10px;">// passa o rato pelo esquema para ver os dados a circular</p>
+</div>
+</div>
+</div>
+</div>
+
+<h3 class="faixa" data-cor="verde">Formação e mentoria</h3>
+<div class="servico">
+<div class="margem">
+<p class="nota-m">// em palavras simples</p>
+<p style="margin: 0; font: 400 16px/1.6 var(--texto);">Na formação aprendes a usar uma ferramenta com exemplos do teu negócio. Na mentoria falamos com regularidade e decidimos juntos o passo seguinte da empresa.</p>
+</div>
+<div class="corpo">
+<div class="lista">
+<div class="linha-s"><span>Usar assistentes de IA, como o ChatGPT ou o Claude, para escrever, resumir e organizar</span></div>
+<div class="linha-s"><span>Pôr a equipa a usar um programa novo desde o primeiro dia</span></div>
+<div class="linha-s"><span>Informática do dia a dia: email, ficheiros na nuvem, palavras-passe seguras</span></div>
+<div class="linha-s"><span>Mentoria para decidir o que vale a pena digitalizar primeiro</span></div>
+<div class="linha-s"><span>Cursos de IA e tecnologia [a confirmar: presencial, online ou os dois]</span></div>
+</div>
+</div>
+</div>
+
+<h3 class="faixa" data-cor="ambar">Modelação e impressão 3D</h3>
+<div class="servico">
+<div class="margem">
+<p class="nota-m">// em palavras simples</p>
+<p style="margin: 0; font: 400 16px/1.6 var(--texto);">Primeiro desenho a peça no computador, com as medidas certas. Depois a impressora constrói-a em plástico, camada a camada.</p>
+</div>
+<div class="corpo">
+<div class="lado">
+<div class="lista">
+<div class="linha-s"><span>Uma peça partida que já não se fabrica</span></div>
+<div class="linha-s"><span>Suportes e encaixes à medida para a loja ou a oficina</span></div>
+<div class="linha-s"><span>O protótipo de um produto, antes de mandar fabricar</span></div>
+<div class="linha-s"><span>Pequenas séries, com texto ou nome personalizado</span></div>
+<p style="margin: 16px 0 0; font: 400 17px/1.6 var(--texto);">Isto faz-se na madein3d, a minha loja de impressão 3D. <a href="https://madein3d.pt">Encomendar em madein3d.pt</a></p>
+</div>
+<div class="figura" style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+<div class="palco" tabindex="0" role="img" aria-label="Uma peça impressa camada a camada">
+<div class="peca">
+<div class="base"></div>
+<sc-for list="{{camadas}}" as="c" hint-placeholder-count="18">
+<div class="camada" style="transform: translateZ({{c.z}}px) rotateZ({{c.r}}deg) scale({{c.s}}); animation-delay: {{c.d}}s;"></div>
+</sc-for>
+</div>
+</div>
+<p class="nota-m">// passa o rato pela peça para a ver a imprimir</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="exemplos" style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 96px; display: flex; flex-wrap: wrap; gap: 24px 48px;">
+<div class="margem">
+<p class="nota-m">// ideias para começar a conversa, não casos de clientes</p>
+</div>
+<div class="corpo">
+<h2 style="margin: 0; font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--mono); color: var(--tinta);">Como podia ser no teu negócio</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; border-bottom: 1px solid var(--linha);">
+<sc-for list="{{ramos}}" as="r" hint-placeholder-count="5">
+<button type="button" class="aba" onClick="{{r.escolher}}" aria-pressed="{{r.ativo}}" style="{{r.estilo}}">{{r.nome}}</button>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 0;">
+<div style="flex: 1 1 300px; padding: 24px; border: 1px solid var(--linha); display: flex; flex-direction: column; gap: 12px;">
+<span style="font: 700 16px/1.4 var(--mono); color: var(--tinta);">Hoje</span>
+<sc-for list="{{atual.antes}}" as="a" hint-placeholder-count="3">
+<p style="margin: 0; font: 400 17px/1.6 var(--texto);">{{a}}</p>
+</sc-for>
+</div>
+<div data-cor="verde" style="flex: 1 1 300px; padding: 24px; display: flex; flex-direction: column; gap: 12px;">
+<span style="font: 700 16px/1.4 var(--mono); color: var(--tinta);">Depois</span>
+<sc-for list="{{atual.depois}}" as="d" hint-placeholder-count="3">
+<p style="margin: 0; font: 400 17px/1.6 var(--texto);">{{d}}</p>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section id="belessa" data-cor="azul">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center;">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; max-width: 60ch;">
+<h2 style="margin: 0; font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--mono); color: var(--tinta);">Um trabalho que fiz: o Belessa</h2>
+<p style="margin: 0; font: 400 18px/1.6 var(--texto);">Trabalho na HN Hit Nails, onde faço o Belessa, um programa de gestão para salões, estúdios e clínicas. A agenda, a equipa, a caixa, as faturas e a loja ficam no mesmo sítio, e o cliente marca sozinho pela internet.</p>
+<p style="margin: 0; font: 400 18px/1.6 var(--texto);">É usado todos os dias por quem não é técnico. Para a tua empresa faço o mesmo, à tua medida.</p>
+<p style="margin: 0;"><a href="https://www.belessa.pt">Ver o Belessa em belessa.pt</a></p>
+</div>
+<div style="flex: 1 1 280px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: flex-end;">
+<div class="cartao" style="padding: 18px; display: flex; flex-direction: column; gap: 10px; align-items: center;">
+<div class="telefone" role="img" aria-label="Ilustração de uma agenda no telemóvel com as marcações do dia e um lembrete por SMS">
+<span style="font: 700 14px/1.3 var(--mono); color: var(--tinta);">Agenda de hoje</span>
+<div class="slot"><span class="hora">09:00</span><span class="bloco">Unhas, 45 min</span></div>
+<div class="slot"><span class="hora">10:00</span><span class="bloco">Pestanas, 1 h</span></div>
+<div class="slot"><span class="hora">11:00</span><span class="bloco">Corte, 30 min</span></div>
+<div class="slot"><span class="hora">12:00</span><span style="flex: 1; border: 1px dashed var(--linha);"></span></div>
+<div class="slot"><span class="hora">14:00</span><span class="bloco">Limpeza de pele</span></div>
+<div class="sms"><strong>SMS:</strong> Lembrete da tua marcação de amanhã às 15h00.</div>
+</div>
+<span style="font: 400 13px/1.4 var(--mono); color: var(--tinta-suave);">// ilustração; no site vai a captura real</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px;">
+<h2 style="margin: 0; font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--mono); color: var(--tinta);">Como trabalho</h2>
+<ol class="etapas">
+<li><span style="font: 700 20px/1.3 var(--mono); color: var(--tinta);">1. Conversa</span><span style="font: 400 17px/1.6 var(--texto);">30 minutos por videochamada, sem custos. Contas-me como é um dia normal na empresa.</span></li>
+<li style="border-top-color: var(--encarnado);"><span style="font: 700 20px/1.3 var(--mono); color: var(--tinta);">2. Proposta</span><span style="font: 400 17px/1.6 var(--texto);">Mando-te por escrito o que faria, em que ordem, quanto custa e quanto tempo leva.</span></li>
+<li style="border-top-color: var(--verde);"><span style="font: 700 20px/1.3 var(--mono); color: var(--tinta);">3. Trabalho</span><span style="font: 400 17px/1.6 var(--texto);">Faço, instalo ou configuro, e mostro-te cada passo antes de dar por terminado.</span></li>
+<li style="border-top-color: var(--amarelo);"><span style="font: 700 20px/1.3 var(--mono); color: var(--tinta);">4. Entrega</span><span style="font: 400 17px/1.6 var(--texto);">Ensino-te a ti e à equipa a usar. [a confirmar: o apoio depois de entregue]</span></li>
+</ol>
+<p style="margin: 0; max-width: 64ch; font: 400 17px/1.6 var(--texto); color: var(--tinta-suave);">Para a conversa basta trazeres uma ou duas tarefas que te tiram mais tempo, os programas que já usas e quantas pessoas trabalham contigo.</p>
+</section>
+
+<section id="quem" style="max-width: 1120px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start;">
+<div data-cor="encarnado" style="flex: 0 1 300px; aspect-ratio: 4 / 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;">
+<span style="font: 400 14px/1.5 var(--mono); color: var(--tinta-suave);">[a tua foto]</span>
+</div>
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px; max-width: 62ch;">
+<h2 style="margin: 0; font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--mono); color: var(--tinta);">Quem sou</h2>
+<p style="margin: 0; font: 400 18px/1.6 var(--texto);">Chamo-me Diogo Monteiro e sou programador em Glória do Ribatejo. Durante o dia faço o Belessa na HN Hit Nails; nos tempos livres imprimo peças em 3D na madein3d.</p>
+<p style="margin: 0; font: 400 18px/1.6 var(--texto);">Criei a DMCAD porque vejo pequenos negócios a perder horas com o que um computador fazia em minutos. Explico tudo sem palavras difíceis e não te vendo o que não precisas.</p>
+<p style="margin: 0; font: 700 22px/1.2 var(--mono); color: var(--tinta);">Diogo<span class="pisca" style="color: var(--cursor);">_</span></p>
+</div>
+</section>
+
+<section id="perguntas" style="max-width: 1120px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-direction: column; gap: 24px;">
+<h2 style="margin: 0; font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--mono); color: var(--tinta);">Perguntas que me fazem</h2>
+<div>
+<div class="pergunta"><h3>Não percebo nada de informática. Isto é para mim?</h3><p>É. Explico sem palavras técnicas e só avançamos quando perceberes o que vais receber.</p></div>
+<div class="pergunta"><h3>Quanto custa?</h3><p>Depende do trabalho. A conversa não custa nada e recebes a proposta com o preço antes de eu começar. [a confirmar: valores de referência]</p></div>
+<div class="pergunta"><h3>Vens ao local?</h3><p>Sim, nos distritos de Santarém e Lisboa. O resto faz-se por videochamada, para todo o país.</p></div>
+<div class="pergunta"><h3>Tenho de deixar os programas que já uso?</h3><p>Nem sempre. Muitas vezes o melhor é ligar o que já tens.</p></div>
+<div class="pergunta"><h3>A IA vai substituir alguém da equipa?</h3><p>Não. Tira-lhes o trabalho repetido, para terem tempo para os clientes. As decisões continuam a ser vossas.</p></div>
+<div class="pergunta"><h3>Onde ficam os dados da minha empresa?</h3><p>[a confirmar: onde ficam guardados e que cópias de segurança se fazem]</p></div>
+<div class="pergunta" style="border-bottom: 1px solid var(--linha);"><h3>E se alguma coisa falhar depois?</h3><p>[a confirmar: como é o apoio depois de entregue]</p></div>
+</div>
+</section>
+
+<section id="marcar" data-cor="encarnado">
+<div style="max-width: 1120px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 28px; align-items: flex-start;">
+<h2 style="margin: 0; font: 700 clamp(36px, 6vw, 76px)/1.05 var(--mono); color: var(--tinta); max-width: 18ch;">A tua empresa não cabe num <span class="ch">{</span>template<span class="ch">}</span>.</h2>
+<p style="margin: 0; max-width: 52ch; font: 400 20px/1.6 var(--texto);">Marca 30 minutos por videochamada. Contas-me o que te ocupa o dia e eu digo-te, com franqueza, se te posso ajudar.</p>
+<a class="botao" href="#marcar">Marcar conversa</a>
+<p style="margin: 0; font: 400 15px/1.5 var(--texto); color: var(--tinta-suave);">Escolhes a hora no Cal.com, numa página à parte.</p>
+</div>
+</section>
+
+<footer style="max-width: 1120px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; font: 400 15px/1.5 var(--texto); color: var(--tinta-suave);">
+<span style="font: 700 22px/1 var(--mono); color: var(--tinta);"><span class="ch">{</span>dm<span class="ch">}</span><span style="color: var(--cursor);">_</span></span>
+<a href="mailto:ola@dmcad.pt">ola@dmcad.pt</a>
+<span>Glória do Ribatejo</span>
+<a href="https://madein3d.pt">madein3d.pt</a>
+<a href="https://www.belessa.pt">belessa.pt</a>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"tema":{"editor":"enum","options":["campino","ambar"],"default":"campino"},"$preview":{"width":1440,"height":9600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var self = this;
+    var st = this.state || {};
+    var tema = st.tema || this.props.tema || 'campino';
+    var camadas = [];
+    for (var i = 0; i < 18; i++) {
+      var s = 1 - Math.abs(i - 8) * 0.025;
+      camadas.push({ z: i * 9, r: i * 5, s: s.toFixed(3), d: (i * 0.32).toFixed(2) });
+    }
+    var passo = st.passo || 1;
+    var rotulos = { 1: 'Ver o que a IA faz', 2: 'Ver a resposta preparada', 3: 'Aprovar e enviar', 4: 'Ver outra vez' };
+    var lista = [
+      { id: 'cafe', nome: 'Café ou restaurante',
+        antes: ['As reservas estão num caderno junto ao telefone.', 'O Wi-Fi dos clientes é o mesmo da caixa.', 'Sempre que um preço muda, reimprimes a ementa.'],
+        depois: ['Os clientes reservam pela internet e recebem lembrete.', 'Os clientes têm um Wi-Fi só deles.', 'A ementa muda-se no telemóvel, num minuto.'] },
+      { id: 'oficina', nome: 'Oficina',
+        antes: ['Os trabalhos estão espalhados por papéis e chamadas.', 'Os clientes ligam a perguntar se o carro já está pronto.', 'Partiu-se uma peça de plástico que já ninguém vende.'],
+        depois: ['Os trabalhos estão numa lista, à vista de todos.', 'O cliente recebe uma mensagem quando o carro está pronto.', 'A peça é desenhada e impressa em 3D.'] },
+      { id: 'loja', nome: 'Loja',
+        antes: ['O stock conta-se à mão no fim do mês.', 'As encomendas chegam por Instagram e WhatsApp e perdem-se.', 'A equipa não sabe usar metade do programa da caixa.'],
+        depois: ['O stock atualiza-se a cada venda.', 'Os pedidos chegam todos ao mesmo sítio.', 'A equipa teve formação e usa a caixa toda.'] },
+      { id: 'salao', nome: 'Salão ou clínica',
+        antes: ['A agenda é de papel e ninguém a vê de fora.', 'Há clientes que faltam sem avisar.', 'As faturas fazem-se à mão no fim do dia.'],
+        depois: ['Os clientes marcam pela internet.', 'Na véspera recebem um lembrete por SMS.', 'As faturas saem do programa.'] },
+      { id: 'escritorio', nome: 'Escritório',
+        antes: ['Respondes aos mesmos emails todos os dias.', 'Os ficheiros importantes estão só num computador.', 'Copias dados de um programa para outro à mão.'],
+        depois: ['A IA prepara as respostas e tu aprovas.', 'Há cópias de segurança automáticas.', 'Os programas passam os dados entre si.'] }
+    ];
+    var sel = st.ramo || 'cafe';
+    var atual = lista[0];
+    var ramos = lista.map(function (r) {
+      var ativo = r.id === sel;
+      if (ativo) { atual = r; }
+      return {
+        nome: r.nome,
+        ativo: ativo ? 'true' : 'false',
+        estilo: ativo ? 'border-bottom-color: var(--encarnado);' : 'color: var(--tinta-suave);',
+        escolher: function () { self.setState({ ramo: r.id }); }
+      };
+    });
+    return {
+      tema: tema,
+      emAmbar: tema === 'ambar' ? 'true' : 'false',
+      rotuloTema: tema === 'ambar' ? 'tema campino' : 'tema âmbar',
+      alternar: function () { self.setState({ tema: tema === 'ambar' ? 'campino' : 'ambar' }); },
+      camadas: camadas,
+      p2: passo >= 2,
+      p3: passo >= 3,
+      p4: passo >= 4,
+      rotuloPasso: rotulos[passo],
+      avancar: function () { self.setState({ passo: passo >= 4 ? 1 : passo + 1 }); },
+      ramos: ramos,
+      atual: atual
+    };
+  }
+}
+</script>
+</body>
+</html>
