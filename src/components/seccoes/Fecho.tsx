@@ -1,0 +1,18 @@
+import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
+import { ComChavetas } from "@/components/marca/ComChavetas";
+import { TITULO_FECHO } from "@/conteudo/site";
+
+export function Fecho() {
+  return (
+    <section id="marcar" data-cor="encarnado">
+      <div className="mx-auto flex max-w-[1120px] flex-col items-start gap-7 px-6 py-28">
+        <h2 className="m-0 max-w-[18ch] font-mono text-[clamp(34px,6vw,76px)] font-bold leading-[1.05] text-tinta">
+          <ComChavetas texto={TITULO_FECHO} />
+        </h2>
+        <p className="m-0 max-w-[52ch] text-[20px] leading-[1.6]">Marca 30 minutos por videochamada. Contas-me o que te ocupa o dia e eu digo-te, com franqueza, se te posso ajudar.</p>
+        <BotaoMarcar />
+        <p className="m-0 text-[15px] text-tinta-suave">Escolhes a hora no Cal.com, numa página à parte.</p>
+      </div>
+    </section>
+  );
+}
