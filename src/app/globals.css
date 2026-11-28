@@ -43,3 +43,8 @@ a:hover { color: var(--chaveta); }
   .pisca { animation: pisca 1.05s steps(1) 6; }
   @keyframes pisca { 50% { opacity: 0; } }
 }
+
+.botao { display: inline-flex; align-items: center; min-height: 44px; font: 700 18px/1.2 var(--font-mono); background: var(--acao); color: var(--sobre-acao); border: 2px solid var(--acao); border-radius: 10px; padding: 16px 24px; text-decoration: none; }
+a.botao, a.botao:hover { color: var(--sobre-acao); }
+a.botao:hover { background: transparent; color: var(--acao); }
+.botao-pequeno { font-size: 16px; padding: 10px 16px; }
