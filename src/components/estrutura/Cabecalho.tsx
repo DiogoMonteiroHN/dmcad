@@ -5,10 +5,10 @@ import { TrocaTema } from "@/components/estrutura/TrocaTema";
 import { LigacaoMenu } from "@/components/estrutura/LigacaoMenu";
 
 const MENU = [
-  { href: "/programas-e-ia", nome: "Programas e IA" },
-  { href: "/redes-e-suporte", nome: "Redes e suporte" },
-  { href: "/formacao", nome: "Formação" },
-  { href: "/belessa", nome: "Belessa" },
+  { href: "/programas-e-ia", nome: "Programas e IA", curto: "IA" },
+  { href: "/redes-e-suporte", nome: "Redes e suporte", curto: "Redes" },
+  { href: "/formacao", nome: "Formação", curto: "Formação" },
+  { href: "/belessa", nome: "Belessa", curto: "Belessa" },
 ];
 
 export function Cabecalho() {
@@ -24,11 +24,12 @@ export function Cabecalho() {
         <BotaoMarcar pequeno />
       </div>
       {/* No telemóvel, o menu e o tema ficam numa só linha que desliza para o lado (só esta linha, não a página). */}
-      <div className="order-3 -mx-4 flex w-[calc(100%+2rem)] items-center gap-x-5 overflow-x-auto whitespace-nowrap px-4 sm:order-2 sm:mx-0 sm:w-auto sm:overflow-visible sm:px-0">
-        <nav aria-label="Serviços" className="flex items-center gap-x-5">
+      <div className="order-3 -mx-4 flex w-[calc(100%+2rem)] items-center gap-x-3 overflow-x-auto whitespace-nowrap px-4 sm:order-2 sm:mx-0 sm:w-auto sm:overflow-visible sm:px-0">
+        <nav aria-label="Serviços" className="flex items-center gap-x-3 sm:gap-x-5">
           {MENU.map((m) => (
             <LigacaoMenu key={m.href} href={m.href}>
-              {m.nome}
+              <span className="sm:hidden">{m.curto}</span>
+              <span className="hidden sm:inline">{m.nome}</span>
             </LigacaoMenu>
           ))}
         </nav>
