@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "../../design-system/tokens.css";
+
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-fundo-elevado: var(--fundo-elevado);
+  --color-tinta: var(--tinta);
+  --color-tinta-texto: var(--tinta-texto);
+  --color-tinta-suave: var(--tinta-suave);
+  --color-chaveta: var(--chaveta);
+  --color-cursor: var(--cursor);
+  --color-acao: var(--acao);
+  --color-sobre-acao: var(--sobre-acao);
+  --color-linha: var(--linha);
+  --color-encarnado: var(--encarnado);
+  --color-verde-barrete: var(--verde-barrete);
+  --color-azul-calcao: var(--azul-calcao);
+  --color-ambar: var(--ambar);
+  --font-mono: var(--fonte-mono), "Courier New", monospace;
+  --font-texto: var(--fonte-texto), system-ui, sans-serif;
+}
+
+html { background: var(--fundo); color: var(--tinta-texto); }
+body { margin: 0; font-family: var(--font-texto); background: var(--fundo); color: var(--tinta-texto); }
+a { color: var(--tinta); }
+a:hover { color: var(--chaveta); }
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+
+/* Blocos de cor do campino (mockup v6). Mantêm-se nos dois temas. */
+[data-cor] { background: var(--bloco); color: var(--tinta-texto); }
+[data-cor="encarnado"] { --bloco: #C8102E; --tinta: #FFFFFF; --tinta-texto: #FFFFFF; --tinta-suave: #FFE3E7; --chaveta: #FFD580; --cursor: #FFD580; --linha: #E0596C; --acao: #F7F3EA; --sobre-acao: #C8102E; }
+[data-cor="azul"] { --bloco: #1B2A4A; --tinta: #F7F3EA; --tinta-texto: #F7F3EA; --tinta-suave: #B9C2D6; --chaveta: #FFB000; --cursor: #FFD580; --linha: #3A4A6E; }
+[data-cor="verde"] { --bloco: #1E5631; --tinta: #F7F3EA; --tinta-texto: #F7F3EA; --tinta-suave: #CFE3D5; --chaveta: #FFD580; --cursor: #FFD580; --linha: #3C7350; }
+[data-cor="ambar"] { --bloco: #FFB000; --tinta: #1A1208; --tinta-texto: #1A1208; --tinta-suave: #4A3200; --chaveta: #1E5631; --cursor: #1E5631; --linha: #C98A00; }
+
+/* Cartões dentro dos blocos: voltam às cores do tema da página. */
+.cartao { --fundo: #F7F3EA; --fundo-elevado: #FFFDF8; --tinta: #1B2A4A; --tinta-texto: #1B2A4A; --tinta-suave: #4A5670; --chaveta: #C8102E; --cursor: #1E5631; --linha: #DCD5C6; --acao: #C8102E; --sobre-acao: #FFFFFF; background: var(--fundo-elevado); color: var(--tinta-texto); }
+[data-theme="ambar"] .cartao { --fundo: #1A1208; --fundo-elevado: #241A0C; --tinta: #FFB000; --tinta-texto: #FFD580; --tinta-suave: #C98A00; --chaveta: #FFD580; --cursor: #FFD580; --linha: #3A2A12; --acao: #FFB000; --sobre-acao: #1A1208; }
+
+.ch { color: var(--chaveta); }
+.ok { color: var(--cursor); font-weight: 700; }
+@media (prefers-reduced-motion: no-preference) {
+  .pisca { animation: pisca 1.05s steps(1) 6; }
+  @keyframes pisca { 50% { opacity: 0; } }
+}
