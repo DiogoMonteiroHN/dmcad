@@ -11,10 +11,13 @@ export function AbasRamos({ ramos }: { ramos: Ramo[] }) {
   const ramo = ramos[ativo];
 
   function teclas(e: KeyboardEvent) {
-    const passo = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
-    if (!passo) return;
+    let novo: number;
+    if (e.key === "ArrowRight") novo = (ativo + 1) % ramos.length;
+    else if (e.key === "ArrowLeft") novo = (ativo - 1 + ramos.length) % ramos.length;
+    else if (e.key === "Home") novo = 0;
+    else if (e.key === "End") novo = ramos.length - 1;
+    else return;
     e.preventDefault();
-    const novo = (ativo + passo + ramos.length) % ramos.length;
     setAtivo(novo);
     abas.current[novo]?.focus();
   }

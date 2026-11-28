@@ -1,6 +1,4 @@
 {
-  "outputDirectory": "out",
-  "cleanUrls": true,
   "headers": [
     {
       "source": "/(.*)",

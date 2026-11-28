@@ -3,6 +3,7 @@ import { Secretaria } from "@/components/seccoes/Secretaria";
 import { LigacaoHN } from "@/components/seccoes/LigacaoHN";
 import { Frases } from "@/components/seccoes/Frases";
 import { Departamentos } from "@/components/seccoes/Departamentos";
+import { Impressao3D } from "@/components/seccoes/Impressao3D";
 import { ComoPodiaSer } from "@/components/seccoes/ComoPodiaSer";
 import { Belessa } from "@/components/seccoes/Belessa";
 import { ComoTrabalho } from "@/components/seccoes/ComoTrabalho";
@@ -27,6 +28,7 @@ export default function Inicio() {
       <div className="mx-auto -mt-12 max-w-[1120px] px-6 pb-24">
         <BotaoMarcar />
       </div>
+      <Impressao3D />
       <ComoPodiaSer />
       <Belessa />
       <ComoTrabalho />

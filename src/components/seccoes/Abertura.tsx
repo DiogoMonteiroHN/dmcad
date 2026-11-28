@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { ComChavetas } from "@/components/marca/ComChavetas";
 import { APRESENTACAO, NOTA_MARCAR, O_QUE_FACO, TITULO_ABERTURA } from "@/conteudo/site";
@@ -8,7 +9,7 @@ export function Abertura() {
     <section className="mx-auto flex max-w-[1120px] flex-col gap-6 px-6 pb-10 pt-12 sm:pt-16">
       <h1 className="titulo-abertura">
         {TITULO_ABERTURA.map((l) => (
-          <span key={l} className="linha">
+          <span key={l} className="linha" style={{ "--n": l.length } as CSSProperties}>
             <ComChavetas texto={l} />
           </span>
         ))}

@@ -19,7 +19,8 @@ export function Cabecalho() {
         </span>
         <span className="mt-1 text-[13px] text-tinta-suave">do grupo HN Hit Nails</span>
       </Link>
-      <div className="order-2 sm:order-3">
+      <div className="order-2 flex items-center gap-3 sm:order-3">
+        <TrocaTema />
         <BotaoMarcar pequeno />
       </div>
       <nav aria-label="Serviços" className="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 sm:order-2 sm:w-auto">
@@ -28,7 +29,6 @@ export function Cabecalho() {
             {m.nome}
           </Link>
         ))}
-        <TrocaTema />
       </nav>
     </header>
   );

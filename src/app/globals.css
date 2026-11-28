@@ -47,4 +47,4 @@ a:hover { color: var(--chaveta); }
 .botao { display: inline-flex; align-items: center; min-height: 44px; font: 700 18px/1.2 var(--font-mono); background: var(--acao); color: var(--sobre-acao); border: 2px solid var(--acao); border-radius: 10px; padding: 16px 24px; text-decoration: none; }
 a.botao, a.botao:hover { color: var(--sobre-acao); }
 a.botao:hover { text-decoration: underline; text-underline-offset: 4px; }
-.botao-pequeno { font-size: 16px; padding: 10px 16px; }
+.botao-pequeno { font-size: 16px; padding: 10px 16px; white-space: nowrap; }

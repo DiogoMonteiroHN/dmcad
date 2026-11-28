@@ -1,7 +1,7 @@
 .titulo-abertura { margin: 0; font: 700 clamp(30px, 9vw, 104px)/1.05 var(--font-mono); color: var(--tinta); }
 .titulo-abertura .linha { display: block; }
 @media (min-width: 480px) and (prefers-reduced-motion: no-preference) {
-  .titulo-abertura .linha { width: 15ch; overflow: hidden; white-space: nowrap; animation: escrever 1.1s steps(15) both; }
+  .titulo-abertura .linha { width: calc(var(--n) * 1ch); overflow: hidden; white-space: nowrap; animation: escrever 1.1s steps(var(--n)) both; }
   .titulo-abertura .linha + .linha { animation-delay: 1.3s; }
   @keyframes escrever { from { width: 0; } }
 }

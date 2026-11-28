@@ -14,7 +14,7 @@ export const RAMOS: Ramo[] = [
   { id: "salao", nome: "Salão ou clínica", destino: "/belessa",
     antes: ["A agenda é de papel e ninguém a vê de fora.", "Há clientes que faltam sem avisar.", "As faturas fazem-se à mão no fim do dia."],
     depois: ["Os clientes marcam pela internet.", "Na véspera recebem um lembrete por SMS.", "As faturas saem do programa."] },
-  { id: "escritorio", nome: "Escritório", destino: "/redes-e-suporte",
+  { id: "escritorio", nome: "Escritório", destino: "/programas-e-ia",
     antes: ["Respondes aos mesmos emails todos os dias.", "Os ficheiros importantes estão só num computador.", "Copias dados de um programa para outro à mão."],
     depois: ["A IA prepara as respostas e tu aprovas.", "Há cópias de segurança automáticas.", "Os programas passam os dados entre si."] },
 ];
