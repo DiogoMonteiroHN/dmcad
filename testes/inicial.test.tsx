@@ -11,7 +11,7 @@ const titulos = [...html.matchAll(/<h([12])[^>]*>(.*?)<\/h\1>/g)].map((m) => m[2
 
 describe("página inicial", () => {
   it("tem as secções pela ordem do spec", () => {
-    const esperados = ["O que me costumam dizer", "O que faço", "Como podia ser no teu negócio", "Um trabalho que fiz: o Belessa", "Como trabalho", "Quem sou", "Perguntas que me fazem", "A tua empresa não cabe num"];
+    const esperados = ["O que me costumam dizer", "O que faço", "Como podia ser no teu negócio", "Um trabalho meu: o Belessa", "Como trabalho", "Quem sou", "Perguntas que me fazem", "A tua empresa não cabe num"];
     let pos = -1;
     for (const e of esperados) {
       const i = titulos.findIndex((t) => t.startsWith(e));
