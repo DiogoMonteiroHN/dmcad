@@ -93,7 +93,9 @@ Diogo escolheu a Vercel e não contestou a forma de construir, mas não a escolh
 2. Abertura: título (por decidir, §10), uma frase sobre quem é o Diogo e o que faz, botão de marcar **no primeiro ecrã do
    telemóvel**, «É por videochamada e não custa nada.»
 3. A secretária: a animação dos papéis que se arrumam (única animação automática; ver §7).
-4. Faixa de confiança HN: só factos verificáveis (as casas HN, o Belessa, a Luckytarget com NIF e faturas certificadas).
+4. Faixa de confiança HN: só factos verificáveis e só o que é da própria HN (Diogo, 28/11/2026: «a nossa loja HN, a
+   Academy, tudo o que seja da HN e não franquias ou formadoras»), mais o Belessa e a Luckytarget com NIF e faturas
+   certificadas. Nenhuma franquia nem formadora é nomeada.
    Números só tirados da base com `select` e citados.
 5. «O que me costumam dizer, e o que eu faço»: tabela de frases → resposta, cada linha leva à página do departamento.
    Frases **sem aspas** (não são citações de clientes).
@@ -162,6 +164,7 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 - Alojamento na Vercel, Hobby agora e Pro quando pronto.
 - Estrutura: opção 2.
 - Página do Belessa: ajuda paga a começar **e** adesão direta, com código de revendedor da DMCAD.
+- Faixa de confiança: só o que é da HN (loja HN, HN Academy); nunca franquias nem formadoras.
 - Visual: mais cor (blocos do campino), sem cara de IA, explicações em linguagem simples.
 
 ## 11. Em aberto (só o Diogo pode responder)
@@ -179,7 +182,8 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 11. Código de revendedor da DMCAD no Belessa (criado pelo Diogo em `/admin/revendedores`) e preço da ajuda a começar.
     Confirmar que a adesão com `?convite=` já liga a casa ao revendedor: a 21/10/2026 ainda não ligava
     (`Belessa-v2/docs/desenho/modulo-belessa-no-hub.md`, «O link do revendedor só funciona quando o `/aderir` escrever»).
-12. Faixa de confiança HN: que factos se podem mostrar (que casas HN se nomeiam, que números, de que fonte).
+12. Faixa de confiança HN: nomes exatos e ligações da loja HN e da HN Academy; se entram números e quais (tirados da
+    base com `select`, citados).
 
 ## 12. Deixado ao construtor
 
