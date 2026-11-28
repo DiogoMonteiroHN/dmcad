@@ -93,10 +93,9 @@ Diogo escolheu a Vercel e não contestou a forma de construir, mas não a escolh
 2. Abertura: título (por decidir, §10), uma frase sobre quem é o Diogo e o que faz, botão de marcar **no primeiro ecrã do
    telemóvel**, «É por videochamada e não custa nada.»
 3. A secretária: a animação dos papéis que se arrumam (única animação automática; ver §7).
-4. Faixa de confiança HN: só factos verificáveis e só o que é da própria HN (Diogo, 28/11/2026: «a nossa loja HN, a
-   Academy, tudo o que seja da HN e não franquias ou formadoras»), mais o Belessa e a Luckytarget com NIF e faturas
-   certificadas. Nenhuma franquia nem formadora é nomeada.
-   Números só tirados da base com `select` e citados.
+4. Ligação à HN, discreta (Diogo, 28/11/2026: «não quero criar muitas referências dessas»): uma linha a dizer que a
+   DMCAD faz parte do grupo HN Hit Nails, com ligações para www.hnhitnails.com e academy.hnhitnails.com. **Sem números,
+   anos nem selos** da HN. Franquias e formadoras nunca se nomeiam.
 5. «O que me costumam dizer, e o que eu faço»: tabela de frases → resposta, cada linha leva à página do departamento.
    Frases **sem aspas** (não são citações de clientes).
 6. Os departamentos: uma faixa de cor por departamento, com 2–3 linhas e ligação à página dele.
@@ -164,7 +163,8 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 - Alojamento na Vercel, Hobby agora e Pro quando pronto.
 - Estrutura: opção 2.
 - Página do Belessa: ajuda paga a começar **e** adesão direta, com código de revendedor da DMCAD.
-- Faixa de confiança: só o que é da HN (loja HN, HN Academy); nunca franquias nem formadoras.
+- Ligação à HN: uma linha «do grupo HN Hit Nails» com hnhitnails.com e academy.hnhitnails.com; sem números, anos nem
+  selos; nunca franquias nem formadoras.
 - Visual: mais cor (blocos do campino), sem cara de IA, explicações em linguagem simples.
 
 ## 11. Em aberto (só o Diogo pode responder)
@@ -182,12 +182,7 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 11. Código de revendedor da DMCAD no Belessa (criado pelo Diogo em `/admin/revendedores`) e preço da ajuda a começar.
     Confirmar que a adesão com `?convite=` já liga a casa ao revendedor: a 21/10/2026 ainda não ligava
     (`Belessa-v2/docs/desenho/modulo-belessa-no-hub.md`, «O link do revendedor só funciona quando o `/aderir` escrever»).
-12. Faixa de confiança HN: ligações confirmadas pelo Diogo (28/11/2026): **www.hnhitnails.com** (loja «Hit Nails») e
-    **academy.hnhitnails.com** («HN Hit Nails Academy»). Factos lidos nesses sites a 28/11/2026 (WebFetch), por escolher
-    com o Diogo antes de usar: «Desde 2008» (academia, início) contra «desde 2010» (academia, rodapé) e «desde 2015» (loja,
-    rodapé) — contradizem-se; «30.000+ alunas formadas», «25+ academias» (pode incluir franquias, que não se nomeiam);
-    «mais de 150 pontos de distribuição» (loja, /quem-somos); selos em imagem DGERT, SGS ISO 9001, PME Líder 2023 (não
-    verificados em registos oficiais). Nenhum destes números entra sem o OK do Diogo.
+12. (resolvido) Ligação à HN: só a linha e as duas ligações, sem números (Diogo, 28/11/2026).
 
 ## 12. Deixado ao construtor
 
