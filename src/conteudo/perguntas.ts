@@ -4,7 +4,7 @@ export type Pergunta = { p: string; r: string };
 
 export const PERGUNTAS: Pergunta[] = [
   { p: "Não percebo nada de informática. Isto é para mim?", r: "É. Explico sem palavras técnicas e só avançamos quando perceberes o que vais receber." },
-  { p: "Quanto custa?", r: `Depende do trabalho. A conversa não custa nada e recebes a proposta com o preço antes de eu começar. ${pendente("valores de referência")}` },
+  { p: "Quanto custa?", r: "Depende do trabalho. A conversa não custa nada e, depois dela, recebes a proposta com o preço antes de eu começar." },
   { p: "Vens ao local?", r: "Sim, nos distritos de Santarém e Lisboa. O resto faz-se por videochamada, para todo o país." },
   { p: "Em quanto tempo me respondes?", r: pendente("tempo de resposta") },
   { p: "Tenho de deixar os programas que já uso?", r: "Nem sempre. Muitas vezes o melhor é ligar o que já tens." },
