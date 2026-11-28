@@ -23,30 +23,105 @@ function Cota({ x1, x2, y, texto }: { x1: number; x2: number; y: number; texto: 
   );
 }
 
-export function DesenhoRede() {
-  const aparelhos = [
-    { x: 300, y: 20, nome: "computador" },
-    { x: 300, y: 150, nome: "impressora" },
-    { x: 560, y: 20, nome: "pagamentos" },
-    { x: 560, y: 150, nome: "Wi-Fi clientes" },
-  ];
+function Router() {
   return (
-    <Planta altura={250} rotulo="Planta da rede: o router liga o computador, a impressora, os pagamentos, o Wi-Fi dos clientes e a internet">
-      <line {...T} x1={0} y1={110} x2={120} y2={110} />
-      <rect {...T} x={120} y={85} width={110} height={50} />
-      <line {...T} x1={230} y1={110} x2={820} y2={110} />
-      {aparelhos.map((a) => (
-        <g key={a.nome}>
-          <line {...T} x1={a.x + 75} y1={a.y < 100 ? 65 : 110} x2={a.x + 75} y2={a.y < 100 ? 110 : 150} />
-          <rect {...T} x={a.x} y={a.y} width={150} height={45} />
-          <text x={a.x + 75} y={a.y + 28} textAnchor="middle">{a.nome}</text>
-        </g>
-      ))}
-      <rect {...T} x={820} y={85} width={150} height={50} />
-      <text x={175} y={115} textAnchor="middle">router</text>
-      <text x={895} y={115} textAnchor="middle">internet</text>
-      <circle className="caneta" cx={820} cy={110} r={5} />
-      <Cota x1={120} x2={970} y={236} texto="a tua rede, montada no local" />
+    <g transform="translate(90 80)">
+      <line {...T} x1={22} y1={30} x2={10} y2={0} />
+      <line {...T} x1={118} y1={30} x2={130} y2={0} />
+      <circle {...T} cx={10} cy={0} r={3} />
+      <circle {...T} cx={130} cy={0} r={3} />
+      <rect {...T} x={0} y={30} width={140} height={40} rx={6} />
+      {[24, 38, 52].map((x) => <circle key={x} {...T} cx={x} cy={50} r={3} />)}
+      {[82, 98, 114].map((x) => <rect key={x} {...T} x={x} y={46} width={11} height={9} />)}
+    </g>
+  );
+}
+
+function Monitor() {
+  return (
+    <g transform="translate(300 0)">
+      <rect {...T} x={0} y={0} width={150} height={78} rx={4} />
+      <rect {...T} x={8} y={8} width={134} height={58} />
+      <path {...T} d="M 66 78 L 60 94 L 90 94 L 84 78" />
+      <line {...T} x1={45} y1={96} x2={105} y2={96} />
+      <rect {...T} x={15} y={100} width={120} height={12} rx={2} />
+      <line {...T} x1={25} y1={106} x2={125} y2={106} />
+    </g>
+  );
+}
+
+function Impressora() {
+  return (
+    <g transform="translate(300 165)">
+      <path {...T} d="M 35 25 L 45 0 L 105 0 L 115 25" />
+      <rect {...T} x={0} y={25} width={150} height={50} rx={8} />
+      <line {...T} x1={25} y1={45} x2={110} y2={45} />
+      <circle {...T} cx={130} cy={40} r={4} />
+      <path {...T} d="M 40 75 L 36 88 L 114 88 L 110 75" />
+    </g>
+  );
+}
+
+function Terminal() {
+  const teclas = [0, 1, 2].flatMap((c) => [0, 1, 2].map((l) => ({ x: 14 + c * 22, y: 56 + l * 16 })));
+  return (
+    <g transform="translate(585 0)">
+      <rect {...T} x={25} y={0} width={40} height={18} rx={2} />
+      <rect {...T} x={0} y={10} width={90} height={105} rx={10} />
+      <rect {...T} x={10} y={22} width={70} height={26} rx={2} />
+      {teclas.map((t) => <rect key={`${t.x}-${t.y}`} {...T} x={t.x} y={t.y} width={16} height={10} rx={2} />)}
+    </g>
+  );
+}
+
+function TelemovelWifi() {
+  return (
+    <g transform="translate(602 160)">
+      <path {...T} d="M 6 18 A 30 30 0 0 1 50 18" />
+      <path {...T} d="M 14 24 A 19 19 0 0 1 42 24" />
+      <circle {...T} cx={28} cy={30} r={3} />
+      <rect {...T} x={0} y={40} width={56} height={92} rx={9} />
+      <rect {...T} x={6} y={50} width={44} height={66} rx={2} />
+      <circle {...T} cx={28} cy={124} r={4} />
+    </g>
+  );
+}
+
+function Globo() {
+  return (
+    <g>
+      <circle {...T} cx={880} cy={130} r={55} />
+      <ellipse {...T} cx={880} cy={130} rx={22} ry={55} />
+      <line {...T} x1={825} y1={130} x2={935} y2={130} />
+      <path {...T} d="M 835 100 Q 880 112 925 100" />
+      <path {...T} d="M 835 160 Q 880 148 925 160" />
+    </g>
+  );
+}
+
+export function DesenhoRede() {
+  return (
+    <Planta altura={330} rotulo="Planta da rede: o router liga o computador, a impressora, o terminal de pagamento, o Wi-Fi dos clientes e a internet">
+      <line {...T} x1={0} y1={130} x2={90} y2={130} />
+      <line {...T} x1={230} y1={130} x2={825} y2={130} />
+      <line {...T} x1={375} y1={112} x2={375} y2={130} />
+      <line {...T} x1={375} y1={130} x2={375} y2={165} />
+      <line {...T} x1={630} y1={115} x2={630} y2={130} />
+      <line {...T} x1={630} y1={130} x2={630} y2={160} />
+      <Router />
+      <Monitor />
+      <Impressora />
+      <Terminal />
+      <TelemovelWifi />
+      <Globo />
+      <text x={160} y={175} textAnchor="middle">router</text>
+      <text x={462} y={50}>computador</text>
+      <text x={462} y={215}>impressora</text>
+      <text x={690} y={62}>pagamentos</text>
+      <text x={672} y={250}>Wi-Fi clientes</text>
+      <text x={880} y={210} textAnchor="middle">internet</text>
+      <circle className="caneta" cx={825} cy={130} r={5} />
+      <Cota x1={90} x2={935} y={322} texto="a tua rede, montada no local" />
     </Planta>
   );
 }
@@ -54,45 +129,59 @@ export function DesenhoRede() {
 export function DesenhoPrograma() {
   const linhas = ["ficha de clientes", "marcações", "faturas"];
   return (
-    <Planta rotulo="Planta de um programa à medida: o mesmo ecrã com a ficha de clientes, as marcações e as faturas, no computador e no telemóvel">
-      <line {...T} x1={0} y1={110} x2={100} y2={110} />
-      <rect {...T} x={100} y={15} width={520} height={190} />
-      <line {...T} x1={100} y1={50} x2={620} y2={50} />
-      <line {...T} x1={230} y1={50} x2={230} y2={205} />
+    <Planta altura={240} rotulo="Planta de um programa à medida: o mesmo programa com a ficha de clientes, as marcações e as faturas, no portátil e no telemóvel">
+      <line {...T} x1={0} y1={110} x2={110} y2={110} />
+      <rect {...T} x={110} y={10} width={500} height={185} rx={8} />
+      <circle {...T} cx={360} cy={18} r={2} />
+      <rect {...T} x={122} y={26} width={476} height={158} />
+      <line {...T} x1={122} y1={52} x2={598} y2={52} />
+      {[0, 1, 2].map((i) => <circle key={i} {...T} cx={136 + i * 12} cy={39} r={3} />)}
+      <line {...T} x1={235} y1={52} x2={235} y2={184} />
+      {[70, 92, 114].map((y) => <line key={y} {...T} x1={140} y1={y} x2={215} y2={y} />)}
       {linhas.map((l, i) => (
         <g key={l}>
-          <rect {...T} x={260} y={72 + i * 42} width={330} height={30} />
-          <text x={275} y={92 + i * 42}>{l}</text>
+          <rect {...T} x={255} y={70 + i * 36} width={320} height={26} rx={3} />
+          <text x={268} y={88 + i * 36}>{l}</text>
         </g>
       ))}
-      <line {...T} x1={620} y1={110} x2={700} y2={110} />
-      <rect {...T} x={700} y={30} width={110} height={170} rx={14} />
-      <line {...T} x1={720} y1={60} x2={790} y2={60} />
-      <line {...T} x1={720} y1={85} x2={790} y2={85} />
-      <line {...T} x1={720} y1={110} x2={790} y2={110} />
-      <text x={830} y={115}>também no telemóvel</text>
+      <path {...T} d="M 80 195 L 640 195 L 615 215 L 105 215 Z" />
+      <line {...T} x1={320} y1={195} x2={400} y2={195} />
+      <line {...T} x1={610} y1={110} x2={700} y2={110} />
+      <rect {...T} x={700} y={35} width={100} height={175} rx={14} />
+      <rect {...T} x={710} y={55} width={80} height={130} rx={3} />
+      {[75, 100, 125].map((y) => <line key={y} {...T} x1={720} y1={y} x2={780} y2={y} />)}
+      <line {...T} x1={735} y1={45} x2={765} y2={45} />
+      <text x={820} y={115}>também no telemóvel</text>
       <circle className="caneta" cx={700} cy={110} r={5} />
     </Planta>
   );
 }
 
 export function DesenhoPeca() {
-  const camadas = Array.from({ length: 12 }, (_, i) => ({ y: 182 - i * 11, recuo: Math.abs(i - 6) * 6 }));
+  const camadas = Array.from({ length: 10 }, (_, i) => ({ y: 168 - i * 7, recuo: Math.abs(i - 5) * 5 }));
   return (
-    <Planta rotulo="Planta de uma peça impressa em 3D, desenhada camada a camada sobre a base da impressora">
-      <line {...T} x1={0} y1={196} x2={300} y2={196} />
-      <rect {...T} x={300} y={190} width={400} height={12} />
+    <Planta altura={240} rotulo="Planta de uma impressora 3D a imprimir uma peça camada a camada, com a bobina de filamento ao lado">
+      <line {...T} x1={0} y1={205} x2={320} y2={205} />
+      <line {...T} x1={320} y1={205} x2={700} y2={205} />
+      <line {...T} x1={340} y1={205} x2={340} y2={25} />
+      <line {...T} x1={680} y1={205} x2={680} y2={25} />
+      <line {...T} x1={330} y1={25} x2={690} y2={25} />
+      <line {...T} x1={340} y1={70} x2={680} y2={70} />
+      <rect {...T} x={490} y={58} width={44} height={30} rx={3} />
+      <path {...T} d="M 504 88 L 520 88 L 512 100 Z" />
+      <rect {...T} x={380} y={175} width={260} height={10} />
       {camadas.map((c) => (
-        <line key={c.y} {...T} x1={380 + c.recuo} y1={c.y} x2={620 - c.recuo} y2={c.y} />
+        <line key={c.y} {...T} x1={460 + c.recuo} y1={c.y} x2={564 - c.recuo} y2={c.y} />
       ))}
-      <path {...T} d="M 488 20 L 512 20 L 506 44 L 494 44 Z" />
-      <line {...T} x1={500} y1={44} x2={500} y2={56} />
-      <circle className="caneta" cx={500} cy={60} r={5} />
+      <circle {...T} cx={790} cy={70} r={34} />
+      <circle {...T} cx={790} cy={70} r={9} />
+      <path {...T} d="M 764 90 Q 660 20 534 66" />
+      <circle className="caneta" cx={512} cy={104} r={5} />
       <g className="cota">
-        <line x1={720} y1={60} x2={720} y2={190} />
-        <line x1={712} y1={60} x2={728} y2={60} />
-        <line x1={712} y1={190} x2={728} y2={190} />
-        <text x={740} y={130}>camada a camada</text>
+        <line x1={600} y1={105} x2={600} y2={172} />
+        <line x1={592} y1={105} x2={608} y2={105} />
+        <line x1={592} y1={172} x2={608} y2={172} />
+        <text x={614} y={144}>camada a camada</text>
       </g>
     </Planta>
   );
