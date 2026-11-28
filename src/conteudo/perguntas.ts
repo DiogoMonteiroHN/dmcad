@@ -10,6 +10,6 @@ export const PERGUNTAS: Pergunta[] = [
   { p: "Tenho de deixar os programas que já uso?", r: "Nem sempre. Muitas vezes o melhor é ligar o que já tens." },
   { p: "A IA vai substituir alguém da equipa?", r: "Não. Tira-lhes o trabalho repetido, para terem tempo para os clientes. As decisões continuam a ser vossas." },
   { p: "Onde ficam os dados da minha empresa?", r: pendente("onde ficam guardados e que cópias de segurança se fazem") },
-  { p: "E se alguma coisa falhar depois?", r: pendente("como é o apoio depois de entregue") },
+  { p: "E se alguma coisa falhar depois?", r: "Podes ficar com uma mensalidade de apoio, se quiseres. Sem ela, o apoio paga-se à hora. Na proposta fica escrito o que cada opção inclui." },
   { p: "Quem me passa a fatura?", r: "A Luckytarget, Lda., empresa do grupo HN Hit Nails." },
 ];
