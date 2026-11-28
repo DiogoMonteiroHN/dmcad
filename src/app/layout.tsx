@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SCRIPT_TEMA } from "@/lib/tema";
 import { SITE_URL } from "@/conteudo/site";
 import { PassarUtm } from "@/components/estrutura/PassarUtm";
+import { MiraCad } from "@/components/estrutura/MiraCad";
 import { Cabecalho } from "@/components/estrutura/Cabecalho";
 import { Rodape } from "@/components/estrutura/Rodape";
 import "./globals.css";
@@ -30,6 +31,7 @@ export default function Raiz({ children }: { children: React.ReactNode }) {
         {children}
         <Rodape />
         <PassarUtm />
+        <MiraCad />
         <Analytics />
       </body>
     </html>
