@@ -46,7 +46,7 @@ export function PaginaDepartamento({ d }: { d: Departamento }) {
         </div>
         <div className="flex min-w-0 flex-[999_1_560px] flex-wrap items-start gap-8">
           <div className="flex min-w-0 flex-[1_1_320px] flex-col">
-            <h2 className="m-0 mb-3 font-mono text-[24px] font-bold text-tinta">O que posso fazer por ti</h2>
+            <h2 className="m-0 mb-3 font-mono text-[24px] font-bold text-tinta">{belessa ? "O que o Belessa faz, e como te ajudo" : "O que posso fazer por ti"}</h2>
             {d.itens.map((i) => (
               <div key={i.texto} className="flex items-baseline gap-2.5 border-b border-dashed border-linha py-2.5 text-[17px] leading-[1.6]">
                 <span>{i.texto}</span>

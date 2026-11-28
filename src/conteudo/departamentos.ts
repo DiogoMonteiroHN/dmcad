@@ -1,7 +1,7 @@
 import type { Pergunta } from "@/conteudo/perguntas";
 
 export type Cor = "encarnado" | "azul" | "verde" | "ambar";
-export type Onde = "no local" | "à distância" | "os dois";
+export type Onde = "no local" | "à distância" | "no local e à distância";
 export type Departamento = {
   slug: "programas-e-ia" | "redes-e-suporte" | "formacao" | "belessa";
   titulo: string;
@@ -33,7 +33,7 @@ export const DEPARTAMENTOS: Departamento[] = [
     nota: "Tudo isto faz-se à distância, por videochamada.",
     perguntas: [
       { p: "Tenho de deixar os programas que já uso?", r: "Nem sempre. Muitas vezes o melhor é ligar o que já tens." },
-      { p: "A IA vai substituir alguém da equipa?", r: "Não. Tira-lhes o trabalho repetido, para terem tempo para os clientes. As decisões continuam a ser vossas." },
+      { p: "A IA vai substituir alguém da equipa?", r: "Não. Tira à equipa o trabalho repetido, para ter tempo para os clientes. As decisões continuam a ser vossas." },
     ],
   },
   {
@@ -50,7 +50,7 @@ export const DEPARTAMENTOS: Departamento[] = [
       { texto: "Wi-Fi para os clientes, à parte da rede da empresa", onde: "no local" },
       { texto: "Preparar computadores novos e impressoras", onde: "no local" },
       { texto: "Cópias de segurança automáticas dos ficheiros", onde: "à distância" },
-      { texto: "Ajuda quando alguma coisa pára", onde: "os dois" },
+      { texto: "Ajuda quando alguma coisa para", onde: "no local e à distância" },
     ],
     nota: "Vou ao local nos distritos de Santarém e Lisboa.",
     perguntas: [{ p: "Vens ao local?", r: "Sim, nos distritos de Santarém e Lisboa. O resto faz-se por videochamada, para todo o país." }],
@@ -84,9 +84,9 @@ export const DEPARTAMENTOS: Departamento[] = [
     itens: [
       { texto: "Marcações pela internet, a qualquer hora" },
       { texto: "Lembretes por SMS antes de cada marcação" },
-      { texto: "Faturas certificadas pelo Moloni, emitidas a partir do programa" },
+      { texto: "Faturas emitidas a partir do programa, pelo Moloni, um programa de faturação certificado" },
       { texto: "Ajuda a começar: serviços, equipa e clientes passados para o Belessa" },
     ],
-    perguntas: [{ p: "Quem me passa a fatura?", r: "A Luckytarget, Lda., empresa do grupo HN Hit Nails." }],
+    perguntas: [{ p: "Posso aderir sozinho?", r: "Sim: carrega no botão Aderir sozinho no Belessa, no topo desta página. Se preferires ajuda para começar, marca a conversa." }],
   },
 ];

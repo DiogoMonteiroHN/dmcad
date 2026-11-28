@@ -3,8 +3,8 @@
 .botao-figura[aria-pressed="true"] { background: var(--tinta); color: var(--fundo-elevado); }
 .falso { display: inline-block; font: 700 14px/1 var(--font-mono); padding: 9px 12px; border-radius: 10px; border: 2px solid var(--tinta); color: var(--tinta); }
 .falso-cheio { background: var(--tinta); color: var(--fundo-elevado); }
-.rede .fio { stroke: var(--tinta-suave); stroke-width: 2; fill: none; }
-.rede .no { fill: var(--fundo); stroke: var(--tinta); stroke-width: 2; }
+.rede .ligacao { stroke: var(--tinta-suave); stroke-width: 2; fill: none; }
+.rede .traco { fill: none; stroke: var(--tinta); stroke-width: 2.5; }
 .rede .rotulo { fill: var(--tinta); font: 400 15px var(--font-mono); }
 .rede .pacote { stroke: var(--cursor); stroke-width: 6; stroke-linecap: round; fill: none; stroke-dasharray: 1 400; opacity: 0; }
 .palco { perspective: 900px; width: 280px; height: 280px; display: flex; align-items: center; justify-content: center; }

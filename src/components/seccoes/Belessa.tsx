@@ -16,7 +16,7 @@ export function Belessa() {
           <AgendaIlustracao />
           <figure className="m-0 flex w-[240px] flex-col gap-2">
             {/* eslint-disable-next-line @next/next/no-img-element -- export estático, imagem já otimizada */}
-            <img src="/belessa-agenda.jpg" alt="Captura do Belessa no telemóvel: a página da agenda, com a agenda, os pedidos de marcação e o horário" width={780} height={1610} className="block h-auto w-full rounded-[28px] border-2 border-tinta" />
+            <img loading="lazy" decoding="async" src="/belessa-agenda.jpg" alt="Captura do Belessa no telemóvel: a página da agenda, com a agenda, os pedidos de marcação e o horário" width={480} height={991} className="block h-auto w-full rounded-[28px] border-2 border-tinta" />
             <figcaption className="font-mono text-[13px] text-tinta-suave">{"// captura real, dados de exemplo"}</figcaption>
           </figure>
         </div>

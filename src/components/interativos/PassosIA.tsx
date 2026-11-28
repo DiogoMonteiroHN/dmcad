@@ -23,7 +23,7 @@ export function PassosIA() {
         {passo >= 3 && (
           <div className="figura-passo">
             <strong className="font-mono text-[14px] text-tinta">A IA preparou a resposta</strong>
-            <span className="text-[15px]">Bom dia! Tenho aqui o pedido do ano passado. Envio-lhe o orçamento ainda hoje.</span>
+            <span className="text-[15px]">Bom dia! Já tenho o pedido do ano passado. Envio-lhe hoje o orçamento e digo-lhe se ficam prontos até sexta.</span>
             <span className="mt-1 flex gap-2" aria-hidden="true">
               <span className="falso falso-cheio">aprovar</span>
               <span className="falso">mudar</span>

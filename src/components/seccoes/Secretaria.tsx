@@ -10,7 +10,7 @@ const CORES = {
 
 /** Por ordem arrumada. As posições de partida só existem na animação (spec §7). */
 export const NOTAS: { texto: string; cor: keyof typeof CORES; dx: string; dy: string; r: string }[] = [
-  { texto: "fatura nº 23", cor: "encarnado", dx: "40%", dy: "40px", r: "-9deg" },
+  { texto: "fatura n.º 23", cor: "encarnado", dx: "40%", dy: "40px", r: "-9deg" },
   { texto: "ligar à D. Rosa", cor: "ambar", dx: "-2%", dy: "60px", r: "7deg" },
   { texto: "encomenda de 12 caixas", cor: "azul", dx: "30%", dy: "70px", r: "-14deg" },
   { texto: "marcação às 15h00", cor: "verde", dx: "6%", dy: "40px", r: "11deg" },
@@ -21,7 +21,7 @@ export const NOTAS: { texto: string; cor: keyof typeof CORES; dx: string; dy: st
 export function Secretaria() {
   return (
     <div className="secretaria" role="img" aria-label="Papéis espalhados numa secretária arrumam-se numa lista organizada">
-      <span className="font-mono text-[15px] text-tinta-suave">{"// a tua secretária, segunda-feira às 9h00"}</span>
+      <span className="font-mono text-[15px] text-tinta-suave">{"// a tua mesa, segunda-feira às 9h00"}</span>
       {NOTAS.map((n, i) => {
         const [c, t] = CORES[n.cor];
         const estilo = { "--dx": n.dx, "--dy": n.dy, "--r": n.r, "--c": c, "--t": t, "--d": `${i * 0.12}s` } as CSSProperties;

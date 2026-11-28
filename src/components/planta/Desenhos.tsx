@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import "./planta.css";
 
+type Pos = { x?: number; y?: number; e?: number };
+
 /** Um traço que se desenha com o scroll (pathLength 1 para o tracejado ir de 1 a 0). */
 const T = { className: "traco", pathLength: 1 } as const;
 
@@ -23,9 +25,9 @@ function Cota({ x1, x2, y, texto }: { x1: number; x2: number; y: number; texto: 
   );
 }
 
-function Router() {
+export function Router({ x = 90, y = 80, e = 1 }: Pos) {
   return (
-    <g transform="translate(90 80)">
+    <g transform={`translate(${x} ${y}) scale(${e})`}>
       <line {...T} x1={22} y1={30} x2={10} y2={0} />
       <line {...T} x1={118} y1={30} x2={130} y2={0} />
       <circle {...T} cx={10} cy={0} r={3} />
@@ -37,9 +39,9 @@ function Router() {
   );
 }
 
-function Monitor() {
+export function Monitor({ x = 300, y = 0, e = 1 }: Pos) {
   return (
-    <g transform="translate(300 0)">
+    <g transform={`translate(${x} ${y}) scale(${e})`}>
       <rect {...T} x={0} y={0} width={150} height={78} rx={4} />
       <rect {...T} x={8} y={8} width={134} height={58} />
       <path {...T} d="M 66 78 L 60 94 L 90 94 L 84 78" />
@@ -50,9 +52,9 @@ function Monitor() {
   );
 }
 
-function Impressora() {
+export function Impressora({ x = 300, y = 165, e = 1 }: Pos) {
   return (
-    <g transform="translate(300 165)">
+    <g transform={`translate(${x} ${y}) scale(${e})`}>
       <path {...T} d="M 35 25 L 45 0 L 105 0 L 115 25" />
       <rect {...T} x={0} y={25} width={150} height={50} rx={8} />
       <line {...T} x1={25} y1={45} x2={110} y2={45} />
@@ -62,10 +64,10 @@ function Impressora() {
   );
 }
 
-function Terminal() {
+export function Terminal({ x = 585, y = 0, e = 1 }: Pos) {
   const teclas = [0, 1, 2].flatMap((c) => [0, 1, 2].map((l) => ({ x: 14 + c * 22, y: 56 + l * 16 })));
   return (
-    <g transform="translate(585 0)">
+    <g transform={`translate(${x} ${y}) scale(${e})`}>
       <rect {...T} x={25} y={0} width={40} height={18} rx={2} />
       <rect {...T} x={0} y={10} width={90} height={105} rx={10} />
       <rect {...T} x={10} y={22} width={70} height={26} rx={2} />
@@ -74,9 +76,9 @@ function Terminal() {
   );
 }
 
-function TelemovelWifi() {
+export function TelemovelWifi({ x = 602, y = 160, e = 1 }: Pos) {
   return (
-    <g transform="translate(602 160)">
+    <g transform={`translate(${x} ${y}) scale(${e})`}>
       <path {...T} d="M 6 18 A 30 30 0 0 1 50 18" />
       <path {...T} d="M 14 24 A 19 19 0 0 1 42 24" />
       <circle {...T} cx={28} cy={30} r={3} />
@@ -87,14 +89,14 @@ function TelemovelWifi() {
   );
 }
 
-function Globo() {
+export function Globo({ x = 880, y = 130, e = 1 }: Pos) {
   return (
-    <g>
-      <circle {...T} cx={880} cy={130} r={55} />
-      <ellipse {...T} cx={880} cy={130} rx={22} ry={55} />
-      <line {...T} x1={825} y1={130} x2={935} y2={130} />
-      <path {...T} d="M 835 100 Q 880 112 925 100" />
-      <path {...T} d="M 835 160 Q 880 148 925 160" />
+    <g transform={`translate(${x} ${y}) scale(${e})`}>
+      <circle {...T} cx={0} cy={0} r={55} />
+      <ellipse {...T} cx={0} cy={0} rx={22} ry={55} />
+      <line {...T} x1={-55} y1={0} x2={55} y2={0} />
+      <path {...T} d="M -45 -30 Q 0 -18 45 -30" />
+      <path {...T} d="M -45 30 Q 0 18 45 30" />
     </g>
   );
 }

@@ -1,5 +1,5 @@
 export const SITE_URL = "https://www.dmcad.pt";
-export const CAL_URL = "https://cal.com/d/uTLBJxQWZo7dMsCJWyD6nq/30min";
+export const CAL_URL = "https://cal.com/diogo-monteiro-mjpwqx/30min";
 export const EMAIL = "diogo.monteiro@hnhitnails.com";
 export const TELEFONE = "+351 927 243 450";
 export const CODIGO_REVENDEDOR = "ZHRPW6TUDM";
@@ -22,7 +22,7 @@ export const TITULO_ABERTURA = ["Menos papelada.", "Mais {negócio}."] as const;
 export const TITULO_FECHO = "A tua empresa não cabe num {template}.";
 
 export const APRESENTACAO =
-  "Sou o Diogo Monteiro, programador em Glória do Ribatejo. Ajudo micro empresas a gastar menos tempo com papéis, computadores e tarefas que se repetem todos os dias.";
+  "Sou o Diogo Monteiro, programador em Glória do Ribatejo. Ajudo microempresas a gastar menos tempo com papéis, computadores e tarefas que se repetem todos os dias.";
 export const O_QUE_FACO =
   "Faço programas à medida, ponho a IA a preparar o trabalho repetido, e tu decides. Monto redes e dou formação. Trabalho por videochamada para todo o país e vou ao local nos distritos de Santarém e Lisboa.";
 export const NOTA_MARCAR = "É por videochamada e não custa nada.";

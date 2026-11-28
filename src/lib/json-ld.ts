@@ -16,7 +16,7 @@ export function jsonLd() {
           { "@type": "AdministrativeArea", name: "Distrito de Santarém" },
           { "@type": "AdministrativeArea", name: "Distrito de Lisboa" },
         ],
-        provider: { "@type": "Organization", name: LUCKYTARGET.nome, vatID: `PT${LUCKYTARGET.nif.replace(/\s/g, "")}`, address: LUCKYTARGET.morada },
+        parentOrganization: { "@type": "Organization", name: LUCKYTARGET.nome, vatID: `PT${LUCKYTARGET.nif.replace(/\s/g, "")}`, address: LUCKYTARGET.morada },
       },
     ],
   };

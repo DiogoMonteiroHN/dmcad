@@ -13,8 +13,8 @@ const texto = Atkinson_Hyperlegible({ weight: ["400", "700"], subsets: ["latin"]
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "DMCAD: programas à medida, IA, redes e formação para micro empresas", template: "%s | DMCAD" },
-  description: "Diogo Monteiro ajuda micro empresas a gastar menos tempo com papéis, computadores e tarefas repetidas. No local nos distritos de Santarém e Lisboa; por videochamada para todo o país.",
+  title: { default: "DMCAD: programas à medida, IA, redes e formação para microempresas", template: "%s | DMCAD" },
+  description: "Diogo Monteiro ajuda microempresas a gastar menos tempo com papéis, computadores e tarefas repetidas. No local nos distritos de Santarém e Lisboa; por videochamada para todo o país.",
   alternates: { canonical: "./" },
   openGraph: { type: "website", locale: "pt_PT", siteName: "DMCAD", images: [{ url: "/partilha.png", width: 1200, height: 630 }] },
 };

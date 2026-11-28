@@ -1,4 +1,7 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = { title: "Página não encontrada", alternates: { canonical: null } };
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 
 export default function NaoEncontrada() {

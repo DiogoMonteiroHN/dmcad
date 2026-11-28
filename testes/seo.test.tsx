@@ -26,6 +26,8 @@ describe("SEO", () => {
     expect(g).toContain("Distrito de Santarém");
     expect(g).toContain("Distrito de Lisboa");
     expect(g).toContain("Luckytarget, Lda.");
+    expect(g).not.toContain("provider");
+    expect(g).toContain("parentOrganization");
     expect(g).toContain("PT508725607");
     expect(g).toContain("Diogo Monteiro");
   });

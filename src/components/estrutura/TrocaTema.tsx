@@ -22,8 +22,8 @@ export function TrocaTema() {
   }
 
   return (
-    <button type="button" onClick={trocar} aria-pressed={tema === "ambar"} className="min-h-11 whitespace-nowrap rounded-[4px] border border-linha px-3 font-mono text-[15px] text-tinta">
-      Ecrã escuro
+    <button type="button" onClick={trocar} className="min-h-11 whitespace-nowrap rounded-[4px] border border-linha px-3 font-mono text-[15px] text-tinta">
+      {tema === "ambar" ? "Ecrã claro" : "Ecrã escuro"}
     </button>
   );
 }

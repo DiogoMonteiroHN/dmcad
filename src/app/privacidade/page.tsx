@@ -9,6 +9,7 @@ const SECCOES: { t: string; p: string[] }[] = [
     "Quando marcas uma conversa, o Cal.com recolhe o que escreves no formulário de marcação: o teu nome, o teu email e as respostas às perguntas que lá estiverem.",
     "Quando nos escreves por email, tratamos o que nos envias.",
     "Para contar visitas usamos o Vercel Web Analytics, que não usa cookies nem guarda quem és.",
+    "Se carregares em «Ecrã escuro», o browser guarda essa escolha (e só essa) no teu aparelho, para a próxima visita abrir igual. Não guarda mais nada.",
   ] },
   { t: "3. Para quê, e com que base legal", p: [
     "Para preparar e fazer a conversa que marcaste, responder ao que nos escreves e, se quiseres, enviar-te uma proposta: diligências pré-contratuais a teu pedido (RGPD, art. 6.º/1-b).",
@@ -17,7 +18,8 @@ const SECCOES: { t: string; p: string[] }[] = [
   ] },
   { t: "4. Com quem partilhamos", p: [
     "Com o Cal.com, que gere a agenda das marcações. O Cal.com é uma empresa dos Estados Unidos e trata os dados nos Estados Unidos, ao abrigo do Quadro de Privacidade de Dados UE-EUA e, quando este não se aplica, das cláusulas contratuais-tipo da União Europeia (cal.com/privacy, lido a 28/11/2026).",
-    "Com a Vercel, onde o site está alojado.",
+    "Com a Vercel, onde o site está alojado e que conta as visitas sem cookies. A Vercel é uma empresa dos Estados Unidos e pode tratar dados, como o endereço IP, nos Estados Unidos, ao abrigo do Quadro de Privacidade de Dados UE-EUA ou de cláusulas contratuais-tipo (vercel.com/legal/privacy-policy, lido a 28/11/2026).",
+    "Se chegares por um anúncio, o botão de marcar passa ao Cal.com a origem do anúncio (por exemplo, utm_source), sem nenhum dado teu.",
     "Não vendemos nem cedemos dados a mais ninguém.",
   ] },
   { t: "5. Quanto tempo guardamos", p: [
@@ -25,7 +27,7 @@ const SECCOES: { t: string; p: string[] }[] = [
     "Se passares a ser cliente, os documentos de faturação guardam-se pelo prazo que a lei fiscal exige.",
   ] },
   { t: "6. Os teus direitos", p: [
-    "Tens direito a aceder aos teus dados, corrigi-los, apagá-los, limitar ou opor-te ao seu tratamento, e a recebê-los num formato que possas levar para outro lado.",
+    "Tens direito a aceder aos teus dados, corrigi-los, apagá-los, limitar o seu tratamento ou opor-te a ele, e a recebê-los num formato que possas levar para outro lado.",
     `Para isso escreve para ${EMAIL}.`,
     "Podes também apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD), em www.cnpd.pt.",
   ] },

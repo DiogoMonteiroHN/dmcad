@@ -17,6 +17,9 @@ export function Rodape() {
         <p className="m-0 max-w-[70ch]">
           Os serviços são prestados e faturados pela {LUCKYTARGET.nome}, empresa do grupo HN Hit Nails. {LUCKYTARGET.morada}. NIF {LUCKYTARGET.nif}.
         </p>
+        <p className="m-0 max-w-[70ch]">
+          Litígios de consumo: podes recorrer ao <a href="https://www.cniacc.pt">CNIACC</a>, Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, a entidade de resolução alternativa de litígios a que a Luckytarget está vinculada.
+        </p>
         <nav aria-label="Ligações" className="flex flex-wrap gap-x-6 gap-y-1">
           <Link href="/privacidade" className="inline-flex min-h-11 items-center">Privacidade</Link>
           <a href={LIVRO_DE_RECLAMACOES} className="inline-flex min-h-11 items-center">Livro de Reclamações</a>
