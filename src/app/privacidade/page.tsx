@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import { pendente } from "@/lib/pendentes";
+import { EMAIL, LUCKYTARGET } from "@/conteudo/site";
+
+export const metadata: Metadata = { title: "Privacidade", description: "Como a Luckytarget trata os dados de quem visita o site da DMCAD e marca uma conversa." };
+
+const SECCOES: { t: string; p: string[] }[] = [
+  { t: "1. Quem é responsável", p: [`O responsável pelos dados recolhidos neste site é a ${LUCKYTARGET.nome}, NIF ${LUCKYTARGET.nif}, ${LUCKYTARGET.morada}, empresa do grupo HN Hit Nails que presta e fatura os serviços da DMCAD.`] },
+  { t: "2. Que dados tratamos", p: [
+    "Quando marcas uma conversa, o Cal.com recolhe o que escreves no formulário de marcação: o teu nome, o teu email e as respostas às perguntas que lá estiverem.",
+    "Quando nos escreves por email, tratamos o que nos envias.",
+    "Para contar visitas usamos o Vercel Web Analytics, que não usa cookies nem guarda quem és.",
+  ] },
+  { t: "3. Para quê", p: [
+    "Para preparar e fazer a conversa que marcaste e, se quiseres, enviar-te uma proposta.",
+    "Para saber quantas pessoas visitam o site e que páginas veem, sem as identificar.",
+  ] },
+  { t: "4. Com quem partilhamos", p: [
+    `Com o Cal.com, que gere a agenda das marcações. ${pendente("onde o Cal.com trata os dados")}`,
+    "Com a Vercel, onde o site está alojado.",
+    "Não vendemos nem cedemos dados a mais ninguém.",
+  ] },
+  { t: "5. Quanto tempo guardamos", p: [pendente("prazo de conservação dos dados das marcações e dos emails")] },
+  { t: "6. Os teus direitos", p: [
+    "Tens direito a aceder aos teus dados, corrigi-los, apagá-los, limitar ou opor-te ao seu tratamento, e a recebê-los num formato que possas levar para outro lado.",
+    `Para isso escreve para ${EMAIL}.`,
+    "Podes também apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD), em www.cnpd.pt.",
+  ] },
+];
+
+export default function Privacidade() {
+  return (
+    <main className="mx-auto flex max-w-[760px] flex-col gap-8 px-6 py-16">
+      <h1 className="m-0 font-mono text-[clamp(30px,5vw,48px)] font-bold text-tinta">Privacidade</h1>
+      <p className="m-0 text-[15px] text-tinta-suave">{pendente("revisão por advogado")}</p>
+      {SECCOES.map((s) => (
+        <section key={s.t} className="flex flex-col gap-3">
+          <h2 className="m-0 font-mono text-[22px] font-bold text-tinta">{s.t}</h2>
+          {s.p.map((p) => <p key={p} className="m-0 text-[17px] leading-[1.6]">{p}</p>)}
+        </section>
+      ))}
+    </main>
+  );
+}

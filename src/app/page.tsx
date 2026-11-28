@@ -11,10 +11,12 @@ import { Perguntas } from "@/components/seccoes/Perguntas";
 import { Fecho } from "@/components/seccoes/Fecho";
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { PERGUNTAS } from "@/conteudo/perguntas";
+import { jsonLd } from "@/lib/json-ld";
 
 export default function Inicio() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd()) }} />
       <Abertura />
       <div className="mx-auto flex max-w-[1120px] flex-col gap-4 px-6 pb-24">
         <Secretaria />
