@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { pendente } from "@/lib/pendentes";
 import { EMAIL, LUCKYTARGET } from "@/conteudo/site";
 
 export const metadata: Metadata = { title: "Privacidade", description: "Como a Luckytarget trata os dados de quem visita o site da DMCAD e marca uma conversa." };
@@ -35,7 +34,7 @@ export default function Privacidade() {
   return (
     <main className="mx-auto flex max-w-[760px] flex-col gap-8 px-6 py-16">
       <h1 className="m-0 font-mono text-[clamp(30px,5vw,48px)] font-bold text-tinta">Privacidade</h1>
-      <p className="m-0 text-[15px] text-tinta-suave">{pendente("revisão por advogado")}</p>
+      <p className="m-0 text-[15px] text-tinta-suave">Última atualização: 28 de novembro de 2026.</p>
       {SECCOES.map((s) => (
         <section key={s.t} className="flex flex-col gap-3">
           <h2 className="m-0 font-mono text-[22px] font-bold text-tinta">{s.t}</h2>
