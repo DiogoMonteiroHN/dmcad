@@ -9,7 +9,7 @@ const SECCOES: { t: string; p: string[] }[] = [
     "Quando marcas uma conversa, o Cal.com recolhe o que escreves no formulário de marcação: o teu nome, o teu email e as respostas às perguntas que lá estiverem.",
     "Quando nos escreves por email, tratamos o que nos envias.",
     "Para contar visitas usamos o Vercel Web Analytics, que não usa cookies nem guarda quem és.",
-    "Se carregares em «Ecrã escuro», o browser guarda essa escolha (e só essa) no teu aparelho, para a próxima visita abrir igual. Não guarda mais nada.",
+    "Se mudares para ecrã escuro ou claro, o browser guarda essa escolha (e só essa) no teu aparelho, para a próxima visita abrir igual. Não guarda mais nada.",
   ] },
   { t: "3. Para quê, e com que base legal", p: [
     "Para preparar e fazer a conversa que marcaste, responder ao que nos escreves e, se quiseres, enviar-te uma proposta: diligências pré-contratuais a teu pedido (RGPD, art. 6.º/1-b).",

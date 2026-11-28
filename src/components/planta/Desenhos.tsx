@@ -123,7 +123,7 @@ export function DesenhoRede() {
       <text x={672} y={250}>Wi-Fi clientes</text>
       <text x={880} y={210} textAnchor="middle">internet</text>
       <circle className="caneta" cx={825} cy={130} r={5} />
-      <Cota x1={90} x2={935} y={322} texto="a tua rede, montada no local" />
+      <Cota x1={90} x2={935} y={322} texto="a tua rede, montada no local, em Santarém e Lisboa" />
     </Planta>
   );
 }
@@ -192,7 +192,7 @@ export function DesenhoPeca() {
 /** O fecho assina com o logótipo traçado e a cota da conversa. */
 export function Assinatura() {
   return (
-    <svg className="planta assinatura" viewBox="0 0 640 240" role="img" aria-label="O logótipo {dm}_ desenhado à mão, com a cota: conversa de 30 minutos" preserveAspectRatio="xMinYMid meet">
+    <svg className="planta assinatura" viewBox="0 0 640 240" role="img" aria-label="O logótipo {dm}_ traçado, com a cota: conversa de 30 minutos" preserveAspectRatio="xMinYMid meet">
       <text className="traco-texto" x={0} y={150}>
         <tspan className="ch-t">{"{"}</tspan>dm<tspan className="ch-t">{"}"}</tspan><tspan className="cursor-t">_</tspan>
       </text>

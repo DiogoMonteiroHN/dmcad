@@ -4,7 +4,7 @@ const ETAPAS = [
   { n: "1. Conversa", t: "30 minutos por videochamada, sem custos. Contas-me como é um dia normal na empresa.", cor: "var(--tinta)" },
   { n: "2. Proposta", t: "Mando-te por escrito o que faria, em que ordem, quanto custa e quanto tempo leva.", cor: "var(--encarnado)" },
   { n: "3. Trabalho", t: "Faço, instalo ou configuro, e mostro-te cada passo antes de dar por terminado.", cor: "var(--verde-barrete)" },
-  { n: "4. Entrega", t: "Ensino-te a ti e à equipa a usar. Depois, se quiseres, fazes uma mensalidade de apoio; se não, pagas o apoio à hora.", cor: "var(--ambar)" },
+  { n: "4. Entrega", t: "Ensino-te a ti e à equipa a usá-lo. Depois, se quiseres, ficas com uma mensalidade de apoio; se não, pagas o apoio à hora.", cor: "var(--ambar)" },
 ];
 
 export function ComoTrabalho() {

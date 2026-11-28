@@ -30,7 +30,7 @@ export const DEPARTAMENTOS: Departamento[] = [
       { texto: "A IA a ler emails e pedidos e a preparar a resposta" },
       { texto: "Ligar os programas que já usas, para ninguém escrever duas vezes" },
     ],
-    nota: "Tudo isto faz-se à distância, por videochamada.",
+    nota: "tudo isto faz-se à distância, por videochamada",
     perguntas: [
       { p: "Tenho de deixar os programas que já uso?", r: "Nem sempre. Muitas vezes o melhor é ligar o que já tens." },
       { p: "A IA vai substituir alguém da equipa?", r: "Não. Tira à equipa o trabalho repetido, para ter tempo para os clientes. As decisões continuam a ser vossas." },
@@ -52,7 +52,7 @@ export const DEPARTAMENTOS: Departamento[] = [
       { texto: "Cópias de segurança automáticas dos ficheiros", onde: "à distância" },
       { texto: "Ajuda quando alguma coisa para", onde: "no local e à distância" },
     ],
-    nota: "Vou ao local nos distritos de Santarém e Lisboa.",
+    nota: "vou ao local nos distritos de Santarém e Lisboa",
     perguntas: [{ p: "Vens ao local?", r: "Sim, nos distritos de Santarém e Lisboa. O resto faz-se por videochamada, para todo o país." }],
   },
   {
@@ -83,7 +83,7 @@ export const DEPARTAMENTOS: Departamento[] = [
     ],
     itens: [
       { texto: "Marcações pela internet, a qualquer hora" },
-      { texto: "Lembretes por SMS antes de cada marcação" },
+      { texto: "Lembrete ao cliente por notificação ou SMS antes da marcação" },
       { texto: "Faturas emitidas a partir do programa, pelo Moloni, um programa de faturação certificado" },
       { texto: "Ajuda a começar: serviços, equipa e clientes passados para o Belessa" },
     ],

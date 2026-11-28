@@ -29,6 +29,9 @@ export function PaginaDepartamento({ d }: { d: Departamento }) {
               <a href={`${BELESSA.aderir}?convite=${CODIGO_REVENDEDOR}`} className="inline-flex min-h-11 items-center font-mono text-[17px] font-bold">
                 Aderir sozinho no Belessa
               </a>
+            ) : null}
+            {belessa ? (
+              <span className="w-full text-[15px] text-tinta-suave">A conversa não custa nada. O preço da ajuda a começar vem na proposta.</span>
             ) : (
               <span className="text-[15px] text-tinta-suave">{NOTA_MARCAR}</span>
             )}
