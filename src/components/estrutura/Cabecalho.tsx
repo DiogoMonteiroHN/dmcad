@@ -13,24 +13,27 @@ const MENU = [
 
 export function Cabecalho() {
   return (
-    <header className="mx-auto flex max-w-[1120px] flex-wrap items-center justify-between gap-x-6 gap-y-3 px-6 py-5">
+    <header className="mx-auto flex max-w-[1120px] flex-wrap items-center justify-between gap-x-6 gap-y-1 px-4 pb-1 pt-3 sm:px-6 sm:py-5">
       <Link href="/" aria-label="DMCAD, início" className="flex flex-col no-underline">
-        <span className="text-[26px] leading-none">
+        <span className="text-[22px] leading-none sm:text-[26px]">
           <Logotipo />
         </span>
-        <span className="mt-1 text-[13px] text-tinta-suave">do grupo HN Hit Nails</span>
+        <span className="mt-1 text-[12px] text-tinta-suave sm:text-[13px]">do grupo HN Hit Nails</span>
       </Link>
-      <div className="order-2 flex items-center gap-3 sm:order-3">
-        <TrocaTema />
+      <div className="order-2 sm:order-3">
         <BotaoMarcar pequeno />
       </div>
-      <nav aria-label="Serviços" className="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 sm:order-2 sm:w-auto">
-        {MENU.map((m) => (
-          <LigacaoMenu key={m.href} href={m.href}>
-            {m.nome}
-          </LigacaoMenu>
-        ))}
-      </nav>
+      {/* No telemóvel, o menu e o tema ficam numa só linha que desliza para o lado (só esta linha, não a página). */}
+      <div className="order-3 -mx-4 flex w-[calc(100%+2rem)] items-center gap-x-5 overflow-x-auto whitespace-nowrap px-4 sm:order-2 sm:mx-0 sm:w-auto sm:overflow-visible sm:px-0">
+        <nav aria-label="Serviços" className="flex items-center gap-x-5">
+          {MENU.map((m) => (
+            <LigacaoMenu key={m.href} href={m.href}>
+              {m.nome}
+            </LigacaoMenu>
+          ))}
+        </nav>
+        <TrocaTema />
+      </div>
     </header>
   );
 }
