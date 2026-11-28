@@ -182,8 +182,10 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 11. Código de revendedor da DMCAD no Belessa (criado pelo Diogo em `/admin/revendedores`) e preço da ajuda a começar.
     Confirmar que a adesão com `?convite=` já liga a casa ao revendedor: a 21/10/2026 ainda não ligava
     (`Belessa-v2/docs/desenho/modulo-belessa-no-hub.md`, «O link do revendedor só funciona quando o `/aderir` escrever»).
-12. Faixa de confiança HN: nomes exatos e ligações da loja HN e da HN Academy; se entram números e quais (tirados da
-    base com `select`, citados).
+12. Faixa de confiança HN: o Diogo indicou hnhitnails.pt e academy.hnhitnails.pt (28/11/2026), mas a 28/11/2026 esses
+    endereços não respondiam a partir do ambiente de construção (o proxy devolveu 502), e hnhitnails.com e
+    academy.hnhitnails.com responderam 200. Confirmar o domínio certo; se entram números e quais (tirados da base com
+    `select`, citados).
 
 ## 12. Deixado ao construtor
 
