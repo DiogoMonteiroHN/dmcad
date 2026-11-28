@@ -1,7 +1,7 @@
 import { pendente } from "@/lib/pendentes";
 
 export const SITE_URL = "https://dmcad.pt";
-export const CAL_URL = pendente("link do Cal.com");
+export const CAL_URL = "https://cal.com/d/uTLBJxQWZo7dMsCJWyD6nq/30min";
 export const EMAIL = pendente("email do site");
 export const TELEFONE = pendente("telefone do site");
 export const CODIGO_REVENDEDOR = pendente("código de revendedor da DMCAD no Belessa");
