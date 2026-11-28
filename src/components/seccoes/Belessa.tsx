@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { pendente } from "@/lib/pendentes";
 import { Titulo } from "./Titulo";
 import { AgendaIlustracao } from "@/components/interativos/Ilustracoes";
 
@@ -15,7 +14,11 @@ export function Belessa() {
         </div>
         <div className="flex flex-[1_1_280px] flex-wrap items-end justify-center gap-5">
           <AgendaIlustracao />
-          <p className="m-0 w-[200px] font-mono text-[13px]">{pendente("captura real do Belessa, conta qa@hncare.pt")}</p>
+          <figure className="m-0 flex w-[240px] flex-col gap-2">
+            {/* eslint-disable-next-line @next/next/no-img-element -- export estático, imagem já otimizada */}
+            <img src="/belessa-agenda.jpg" alt="Captura do Belessa no telemóvel: a página da agenda, com a agenda, os pedidos de marcação e o horário" width={780} height={1610} className="block h-auto w-full rounded-[28px] border-2 border-tinta" />
+            <figcaption className="font-mono text-[13px] text-tinta-suave">{"// captura real, dados de exemplo"}</figcaption>
+          </figure>
         </div>
       </div>
     </section>
