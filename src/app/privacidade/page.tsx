@@ -20,7 +20,10 @@ const SECCOES: { t: string; p: string[] }[] = [
     "Com a Vercel, onde o site está alojado.",
     "Não vendemos nem cedemos dados a mais ninguém.",
   ] },
-  { t: "5. Quanto tempo guardamos", p: [pendente("prazo de conservação dos dados das marcações e dos emails")] },
+  { t: "5. Quanto tempo guardamos", p: [
+    "Os dados de quem marca uma conversa ou nos escreve, e não chega a ser cliente, guardam-se durante 12 meses depois do último contacto e depois apagam-se.",
+    "Se passares a ser cliente, os documentos de faturação guardam-se pelo prazo que a lei fiscal exige.",
+  ] },
   { t: "6. Os teus direitos", p: [
     "Tens direito a aceder aos teus dados, corrigi-los, apagá-los, limitar ou opor-te ao seu tratamento, e a recebê-los num formato que possas levar para outro lado.",
     `Para isso escreve para ${EMAIL}.`,
