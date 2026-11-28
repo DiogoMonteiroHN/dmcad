@@ -33,6 +33,7 @@ describe("a planta técnica", () => {
   it("a página inicial tem o fio, os três desenhos e a assinatura", () => {
     const h = renderToStaticMarkup(<Inicio />);
     expect(h).toContain('class="fio"');
+    expect(h).toContain('class="fio-caneta"');
     for (const r of ["rede", "programa", "peça"]) expect(h).toMatch(new RegExp(`aria-label="[^"]*${r}`, "i"));
     expect(h).toContain("assinatura");
   });

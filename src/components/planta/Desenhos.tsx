@@ -117,5 +117,12 @@ export function Assinatura() {
 
 /** A linha contínua da margem esquerda, que liga os desenhos. */
 export function Fio() {
-  return <div aria-hidden="true" className="fio" />;
+  return (
+    <>
+      <div aria-hidden="true" className="fio" />
+      <div aria-hidden="true" className="fio-coluna">
+        <div className="fio-caneta" />
+      </div>
+    </>
+  );
 }

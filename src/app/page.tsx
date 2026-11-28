@@ -43,8 +43,8 @@ export default function Inicio() {
           <DesenhoPeca />
         </div>
         <Impressao3D />
+        <ComoPodiaSer />
       </div>
-      <ComoPodiaSer />
       <Belessa />
       <ComoTrabalho />
       <QuemSou />

@@ -1,10 +1,13 @@
 .com-fio { position: relative; }
-.fio { position: absolute; top: 0; bottom: 0; left: max(11px, calc(50% - 560px + 11px)); width: 2px; background: var(--tinta); pointer-events: none; transform-origin: top; }
+.fio { position: absolute; top: 0; bottom: 0; left: max(10px, calc(50% - 560px + 10px)); width: 3px; background: var(--tinta); pointer-events: none; transform-origin: top; }
+/* A caneta: um ponto que acompanha o fio a meio do ecrã (sticky dentro da coluna do fio). */
+.fio-coluna { position: absolute; top: 0; bottom: 0; left: max(3px, calc(50% - 560px + 3px)); width: 17px; pointer-events: none; }
+.fio-caneta { position: sticky; top: calc(50vh - 8.5px); width: 17px; height: 17px; border-radius: 50%; background: var(--chaveta); border: 3px solid var(--fundo); box-sizing: border-box; }
 .planta { display: block; width: calc(100% + 13px); max-width: 1000px; height: auto; margin-left: -13px; overflow: visible; }
-.planta .traco, .planta .cota line { fill: none; stroke: var(--tinta); stroke-width: 2; }
+.planta .traco, .planta .cota line { fill: none; stroke: var(--tinta); stroke-width: 3; }
 .planta .cota line { stroke: var(--tinta-suave); stroke-width: 1; }
 .planta text { fill: var(--tinta-suave); font: 400 15px var(--font-mono); }
-.planta .caneta { fill: var(--chaveta); }
+.planta .caneta { fill: var(--chaveta); r: 7px; }
 .assinatura { max-width: 640px; margin-left: 0; width: 100%; }
 .assinatura .traco-texto { font: 700 160px/1 var(--font-mono); fill: var(--tinta); stroke: var(--tinta); stroke-width: 2; }
 .assinatura .ch-t { fill: var(--chaveta); stroke: var(--chaveta); }
@@ -13,13 +16,13 @@
 /* No telemóvel o desenho encolhe para um terço: sem rótulos (estão no aria-label) e com traço mais grosso. */
 @media (max-width: 640px) {
   .planta:not(.assinatura) text { display: none; }
-  .planta .traco { stroke-width: 4; }
+  .planta .traco { stroke-width: 6; }
   .assinatura .cota text { font-size: 28px; }
 }
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .fio { animation: crescer linear both; animation-timeline: scroll(root); }
+    .fio { animation: crescer linear both; animation-timeline: view(); animation-range: cover 50vh cover calc(100% - 50vh); }
     .planta .traco { stroke-dasharray: 1; animation: tracar linear both; animation-timeline: view(); animation-range: entry 15% cover 50%; }
     .planta text { animation: surgir-texto linear both; animation-timeline: view(); animation-range: cover 35% cover 50%; }
     .planta .caneta { animation: caneta linear both; animation-timeline: view(); animation-range: entry 15% cover 50%; }
