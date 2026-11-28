@@ -48,7 +48,7 @@ papelada, ou não têm tempo para gerir. Muitos não percebem nada de informáti
 - **Marca:** o sistema de design da DMCAD manda (Courier Prime e Atkinson Hyperlegible; temas «campino» e «âmbar»;
   cores do campino em blocos; sem sombras nem degradês; uma cor de destaque por bloco; chavetas no máximo uma por frase;
   `//` para comentários; tratamento por «tu»).
-- **HN Hit Nails:** marca à vista (assinatura «DMCAD, do grupo HN Hit Nails» e faixa de confiança). Autorização do Diogo
+- **HN Hit Nails:** marca presente mas discreta (assinatura «DMCAD, do grupo HN Hit Nails» e uma linha com ligações). Autorização do Diogo
   para mostrar o Belessa (28/11/2026). Precisa dos ficheiros do logótipo da HN.
 - **Identificação do prestador** sempre acessível (rodapé de todas as páginas): Luckytarget, Lda., morada, NIF, email,
   telefone. Dados atuais em `Belessa-v2/src/lib/textos-site.ts` (`IDENTIFICACAO`); fonte legal citada em
