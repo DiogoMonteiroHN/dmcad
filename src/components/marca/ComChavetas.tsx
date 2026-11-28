@@ -8,9 +8,9 @@ export function ComChavetas({ texto }: { texto: string }) {
       {partes.map((p, i) =>
         p.startsWith("{") ? (
           <Fragment key={i}>
-            <span className="ch">{"{"}</span>
+            <span className="ch" aria-hidden="true">{"{"}</span>
             {p.slice(1, -1)}
-            <span className="ch">{"}"}</span>
+            <span className="ch" aria-hidden="true">{"}"}</span>
           </Fragment>
         ) : (
           <Fragment key={i}>{p}</Fragment>

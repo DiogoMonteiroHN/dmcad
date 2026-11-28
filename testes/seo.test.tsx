@@ -28,6 +28,8 @@ describe("SEO", () => {
     expect(g).toContain("Luckytarget, Lda.");
     expect(g).not.toContain("provider");
     expect(g).toContain("parentOrganization");
+    expect(g).toContain('"@type":"LocalBusiness"');
+    expect(g).not.toContain("ProfessionalService");
     expect(g).toContain("PT508725607");
     expect(g).toContain("Diogo Monteiro");
   });

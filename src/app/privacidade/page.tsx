@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { EMAIL, LUCKYTARGET } from "@/conteudo/site";
+import { openGraph } from "@/lib/partilha";
 
-export const metadata: Metadata = { title: "Privacidade", description: "Como a Luckytarget trata os dados de quem visita o site da DMCAD e marca uma conversa." };
+export const metadata: Metadata = { openGraph: openGraph("/privacidade"), title: "Privacidade", description: "Como a Luckytarget trata os dados de quem visita o site da DMCAD e marca uma conversa." };
 
 const SECCOES: { t: string; p: string[] }[] = [
   { t: "1. Quem é responsável", p: [`O responsável pelos dados recolhidos neste site é a ${LUCKYTARGET.nome}, NIF ${LUCKYTARGET.nif}, ${LUCKYTARGET.morada}, empresa do grupo HN Hit Nails que presta e fatura os serviços da DMCAD.`] },

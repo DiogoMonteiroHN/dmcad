@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Atkinson_Hyperlegible, Courier_Prime } from "next/font/google";
 import { SCRIPT_TEMA } from "@/lib/tema";
 import { SITE_URL } from "@/conteudo/site";
+import { openGraph } from "@/lib/partilha";
 import { PassarUtm } from "@/components/estrutura/PassarUtm";
 import { MiraCad } from "@/components/estrutura/MiraCad";
 import { Estatisticas } from "@/components/estrutura/Estatisticas";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   title: { default: "DMCAD: programas à medida, IA, redes e formação para microempresas", template: "%s | DMCAD" },
   description: "Diogo Monteiro ajuda microempresas a gastar menos tempo com papéis, computadores e tarefas repetidas. No local nos distritos de Santarém e Lisboa; por videochamada para todo o país.",
   alternates: { canonical: "./" },
-  openGraph: { type: "website", locale: "pt_PT", siteName: "DMCAD", images: [{ url: "/partilha.png", width: 1200, height: 630 }] },
+  openGraph: openGraph("/"),
 };
 
 export default function Raiz({ children }: { children: React.ReactNode }) {

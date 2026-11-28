@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DEPARTAMENTOS } from "@/conteudo/departamentos";
+import { openGraph } from "@/lib/partilha";
 import { PaginaDepartamento } from "@/components/seccoes/PaginaDepartamento";
 
 type Props = { params: Promise<{ departamento: string }> };
@@ -17,7 +18,7 @@ function encontrar(slug: string) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const d = encontrar((await params).departamento);
-  return d ? { title: d.titulo, description: d.descricao } : {};
+  return d ? { title: d.titulo, description: d.descricao, openGraph: { ...openGraph(`/${d.slug}`), title: d.titulo, description: d.descricao } } : {};
 }
 
 export default async function Pagina({ params }: Props) {
