@@ -16,7 +16,7 @@ const SECCOES: { t: string; p: string[] }[] = [
     "Para saber quantas pessoas visitam o site e que páginas veem, sem as identificar.",
   ] },
   { t: "4. Com quem partilhamos", p: [
-    `Com o Cal.com, que gere a agenda das marcações. ${pendente("onde o Cal.com trata os dados")}`,
+    "Com o Cal.com, que gere a agenda das marcações. O Cal.com é uma empresa dos Estados Unidos e trata os dados nos Estados Unidos, ao abrigo do Quadro de Privacidade de Dados UE-EUA e, quando este não se aplica, das cláusulas contratuais-tipo da União Europeia (cal.com/privacy, lido a 28/11/2026).",
     "Com a Vercel, onde o site está alojado.",
     "Não vendemos nem cedemos dados a mais ninguém.",
   ] },
