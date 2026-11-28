@@ -1,11 +1,12 @@
-import { pendente } from "@/lib/pendentes";
 import { Titulo } from "./Titulo";
 
 export function QuemSou() {
   return (
     <section className="mx-auto flex max-w-[1120px] flex-wrap items-start gap-x-14 gap-y-10 px-6 pb-24">
-      <div data-cor="encarnado" className="flex aspect-[4/5] w-full max-w-[300px] flex-[0_1_300px] items-center justify-center p-6 text-center font-mono text-[14px] text-tinta-suave">
-        {pendente("foto do Diogo")}
+      <div className="relative w-full max-w-[300px] flex-[0_1_300px]">
+        <div data-cor="encarnado" aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3" />
+        {/* eslint-disable-next-line @next/next/no-img-element -- export estático, a imagem já vem otimizada */}
+        <img src="/diogo.jpg" alt="Diogo Monteiro" width={720} height={959} className="relative block h-auto w-full" />
       </div>
       <div className="flex min-w-0 max-w-[62ch] flex-[999_1_420px] flex-col gap-4">
         <Titulo>Quem sou</Titulo>
