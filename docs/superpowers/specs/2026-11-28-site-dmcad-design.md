@@ -82,7 +82,7 @@ Diogo escolheu a Vercel e não contestou a forma de construir, mas não a escolh
 | `/programas-e-ia` | Programas à medida e automação com IA. |
 | `/redes-e-suporte` | Redes, computadores, cópias de segurança, ajuda quando algo pára. No local nos distritos de Santarém e Lisboa. |
 | `/formacao` | Formação e mentoria em IA e informática. |
-| `/belessa` | Para salões, estúdios e clínicas: o que é o Belessa e como a DMCAD ajuda a começar; leva a belessa.pt. |
+| `/belessa` | Para salões, estúdios e clínicas. Duas saídas (Diogo, 28/11/2026): **marcar conversa** para a ajuda paga a começar (configurar, importar, formar a equipa) e **aderir sozinho** em belessa.pt com o código de revendedor da DMCAD (`https://www.belessa.pt/aderir?convite=<CÓDIGO>`, formato lido em `Belessa-v2/src/app/(app)/revendedor/codigo/page.tsx`). É a única página com ligação externa a meio. |
 | `/impressao-3d` | Modelação e impressão 3D (madein3d). **Fora desta construção** (decisão minha, Claude): entra depois de a madein3d passar para a Luckytarget. Até lá, uma linha com ligação para madein3d.pt e a figura da peça em CSS (sem Three.js). |
 | `/privacidade` | Política de privacidade (quem é responsável, que dados, Cal.com, direitos). |
 
@@ -161,6 +161,7 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 - Autorização para mostrar o Belessa; quem paga é a Luckytarget; os projetos do Diogo passam a ser da Luckytarget.
 - Alojamento na Vercel, Hobby agora e Pro quando pronto.
 - Estrutura: opção 2.
+- Página do Belessa: ajuda paga a começar **e** adesão direta, com código de revendedor da DMCAD.
 - Visual: mais cor (blocos do campino), sem cara de IA, explicações em linguagem simples.
 
 ## 11. Em aberto (só o Diogo pode responder)
@@ -175,8 +176,9 @@ Base: os textos da versão 6 do mockup, com estas correções já decididas:
 8. Ficheiros do logótipo HN; foto do Diogo; fotos reais (peças 3D, redes montadas).
 9. Papel do Diogo no Belessa, em uma frase; números do Belessa que se podem mostrar.
 10. Passagem da madein3d para a Luckytarget (com a HN e o contabilista): data.
-11. Página `/belessa`: a DMCAD vende uma ajuda paga para começar ou só encaminha para a adesão? A entrada leva código de
-    revendedor? (Muda o botão, as ligações e o que se conta.)
+11. Código de revendedor da DMCAD no Belessa (criado pelo Diogo em `/admin/revendedores`) e preço da ajuda a começar.
+    Confirmar que a adesão com `?convite=` já liga a casa ao revendedor: a 21/10/2026 ainda não ligava
+    (`Belessa-v2/docs/desenho/modulo-belessa-no-hub.md`, «O link do revendedor só funciona quando o `/aderir` escrever»).
 12. Faixa de confiança HN: que factos se podem mostrar (que casas HN se nomeiam, que números, de que fonte).
 
 ## 12. Deixado ao construtor
