@@ -2,8 +2,8 @@ import { pendente } from "@/lib/pendentes";
 
 export const SITE_URL = "https://dmcad.pt";
 export const CAL_URL = "https://cal.com/d/uTLBJxQWZo7dMsCJWyD6nq/30min";
-export const EMAIL = pendente("email do site");
-export const TELEFONE = pendente("telefone do site");
+export const EMAIL = "diogo.monteiro@hnhitnails.com";
+export const TELEFONE = "+351 927 243 450";
 export const CODIGO_REVENDEDOR = pendente("código de revendedor da DMCAD no Belessa");
 
 /** Quem presta e fatura os serviços (Belessa-v2/src/lib/textos-site.ts, IDENTIFICACAO). */

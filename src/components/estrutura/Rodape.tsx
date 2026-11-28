@@ -10,8 +10,8 @@ export function Rodape() {
           <span className="text-[22px]">
             <Logotipo longo={false} />
           </span>
-          <span>{EMAIL}</span>
-          <span>{TELEFONE}</span>
+          <a href={`mailto:${EMAIL}`} className="inline-flex min-h-11 items-center">{EMAIL}</a>
+          <a href={`tel:${TELEFONE.replace(/\s/g, "")}`} className="inline-flex min-h-11 items-center">{TELEFONE}</a>
           <span>Glória do Ribatejo</span>
         </div>
         <p className="m-0 max-w-[70ch]">
