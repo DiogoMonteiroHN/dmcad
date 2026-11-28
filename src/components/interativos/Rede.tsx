@@ -30,10 +30,10 @@ export function Rede() {
         <TelemovelWifi x={452} y={232} e={0.72} />
         <text className="rotulo" x={350} y={62}>internet</text>
         <text className="rotulo" x={86} y={140} textAnchor="middle">computador</text>
-        <text className="rotulo" x={470} y={142} textAnchor="middle">impressora</text>
+        <text className="rotulo" x={556} y={142} textAnchor="end">impressora</text>
         <text className="rotulo" x={280} y={262} textAnchor="middle">router</text>
         <text className="rotulo" x={102} y={372} textAnchor="middle">pagamentos</text>
-        <text className="rotulo" x={472} y={372} textAnchor="middle">Wi-Fi clientes</text>
+        <text className="rotulo" x={556} y={372} textAnchor="end">Wi-Fi clientes</text>
       </svg>
       <button type="button" className="botao-figura" aria-pressed={aCircular} onClick={() => setACircular(!aCircular)}>
         Ver os dados a circular

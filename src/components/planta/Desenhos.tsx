@@ -200,7 +200,7 @@ export function Assinatura() {
         <line x1={0} y1={222} x2={440} y2={222} />
         <line x1={0} y1={216} x2={0} y2={228} />
         <line x1={440} y1={216} x2={440} y2={228} />
-        <text x={455} y={228}>conversa de 30 min</text>
+        <text x={0} y={208}>conversa de 30 min</text>
       </g>
     </svg>
   );

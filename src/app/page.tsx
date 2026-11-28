@@ -44,9 +44,15 @@ export default function Inicio() {
         </div>
         <Impressao3D />
         <ComoPodiaSer />
+        <div className="mx-auto -mt-12 max-w-[1120px] px-6 pb-24">
+          <BotaoMarcar />
+        </div>
       </div>
       <Belessa />
       <ComoTrabalho />
+      <div className="mx-auto -mt-12 max-w-[1120px] px-6 pb-24">
+        <BotaoMarcar />
+      </div>
       <QuemSou />
       <Perguntas lista={PERGUNTAS} />
       <Fecho />

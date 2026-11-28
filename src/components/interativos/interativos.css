@@ -26,3 +26,6 @@
 @media (prefers-reduced-motion: reduce) {
   .rede.a-circular .pacote { opacity: 1; stroke-dasharray: none; }
 }
+@media (max-width: 640px) {
+  .rede .rotulo { font-size: 24px; }
+}

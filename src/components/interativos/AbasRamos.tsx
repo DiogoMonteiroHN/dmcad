@@ -48,7 +48,7 @@ export function AbasRamos({ ramos }: { ramos: Ramo[] }) {
           </button>
         ))}
       </div>
-      <div role="tabpanel" id="painel-ramo" aria-labelledby={`aba-${ramo.id}`} className="flex flex-wrap">
+      <div role="tabpanel" id="painel-ramo" aria-labelledby={`aba-${ramo.id}`} className="flex min-h-[38rem] flex-wrap sm:min-h-0">
         <div className="flex flex-[1_1_300px] flex-col gap-3 border border-linha p-6">
           <span className="font-mono text-[16px] font-bold text-tinta">Hoje</span>
           {ramo.antes.map((t) => <p key={t} className="m-0 text-[17px]">{t}</p>)}
@@ -56,7 +56,7 @@ export function AbasRamos({ ramos }: { ramos: Ramo[] }) {
         <div data-cor="verde" className="flex flex-[1_1_300px] flex-col gap-3 p-6">
           <span className="font-mono text-[16px] font-bold text-tinta">Depois</span>
           {ramo.depois.map((t) => <p key={t} className="m-0 text-[17px]">{t}</p>)}
-          <Link href={ramo.destino} className="mt-2 inline-flex min-h-11 items-center">{NOMES_DESTINO[ramo.destino] ?? "Ver como se faz"}</Link>
+          <Link href={ramo.destino} className="ligacao-texto mt-2 inline-flex min-h-11 items-center">{NOMES_DESTINO[ramo.destino] ?? "Ver como se faz"}</Link>
         </div>
       </div>
     </div>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Logotipo } from "@/components/marca/Logotipo";
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { TrocaTema } from "@/components/estrutura/TrocaTema";
+import { LigacaoMenu } from "@/components/estrutura/LigacaoMenu";
 
 const MENU = [
   { href: "/programas-e-ia", nome: "Programas e IA" },
@@ -25,9 +26,9 @@ export function Cabecalho() {
       </div>
       <nav aria-label="Serviços" className="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 sm:order-2 sm:w-auto">
         {MENU.map((m) => (
-          <Link key={m.href} href={m.href} className="inline-flex min-h-11 items-center text-[16px]">
+          <LigacaoMenu key={m.href} href={m.href}>
             {m.nome}
-          </Link>
+          </LigacaoMenu>
         ))}
       </nav>
     </header>
