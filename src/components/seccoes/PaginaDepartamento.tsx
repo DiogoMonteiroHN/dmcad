@@ -1,6 +1,7 @@
 import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 import { PassosIA } from "@/components/interativos/PassosIA";
 import { Rede } from "@/components/interativos/Rede";
+import { AgendaIlustracao, ExemploCurso } from "@/components/interativos/Ilustracoes";
 import { Perguntas } from "@/components/seccoes/Perguntas";
 import { Fecho } from "@/components/seccoes/Fecho";
 import { LigacaoHN } from "@/components/seccoes/LigacaoHN";
@@ -10,7 +11,8 @@ import { BELESSA, CODIGO_REVENDEDOR, NOTA_MARCAR } from "@/conteudo/site";
 function Figura({ slug }: { slug: Departamento["slug"] }) {
   if (slug === "programas-e-ia") return <PassosIA />;
   if (slug === "redes-e-suporte") return <Rede />;
-  return null;
+  if (slug === "formacao") return <ExemploCurso />;
+  return <AgendaIlustracao />;
 }
 
 export function PaginaDepartamento({ d }: { d: Departamento }) {
@@ -60,7 +62,7 @@ export function PaginaDepartamento({ d }: { d: Departamento }) {
               <BotaoMarcar />
             </div>
           </div>
-          <div className="min-w-0 flex-[1_1_340px]">
+          <div data-figura className="min-w-0 flex-[1_1_340px]">
             <Figura slug={d.slug} />
           </div>
         </div>

@@ -84,9 +84,9 @@ export const DEPARTAMENTOS: Departamento[] = [
     itens: [
       { texto: "Marcações pela internet, a qualquer hora" },
       { texto: "Lembretes por SMS antes de cada marcação" },
-      { texto: "Faturas certificadas, emitidas no programa" },
+      { texto: "Faturas certificadas pelo Moloni, emitidas a partir do programa" },
       { texto: "Ajuda a começar: serviços, equipa e clientes passados para o Belessa" },
     ],
-    perguntas: [{ p: "Quem me passa a fatura?", r: "A Luckytarget, Lda., empresa do grupo HN Hit Nails, com fatura certificada." }],
+    perguntas: [{ p: "Quem me passa a fatura?", r: "A Luckytarget, Lda., empresa do grupo HN Hit Nails." }],
   },
 ];

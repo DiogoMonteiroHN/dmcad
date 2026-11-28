@@ -23,3 +23,6 @@
   @keyframes rodar { from { transform: rotateX(64deg) rotateZ(24deg); } to { transform: rotateX(64deg) rotateZ(384deg); } }
   @keyframes imprimir { 0% { opacity: 0; } 6%, 100% { opacity: 1; } }
 }
+@media (prefers-reduced-motion: reduce) {
+  .rede.a-circular .pacote { opacity: 1; stroke-dasharray: none; }
+}
