@@ -26,10 +26,11 @@ describe("SEO", () => {
     expect(g).toContain("Distrito de Santarém");
     expect(g).toContain("Distrito de Lisboa");
     expect(g).toContain("Luckytarget, Lda.");
-    expect(g).not.toContain("provider");
     expect(g).toContain("parentOrganization");
     expect(g).toContain('"@type":"LocalBusiness"');
     expect(g).not.toContain("ProfessionalService");
+    const servico = (jsonLd()["@graph"] as Record<string, unknown>[]).find((n) => n["@type"] === "Service")!;
+    expect(JSON.stringify(servico.provider)).toContain("luckytarget");
     expect(g).toContain("PT508725607");
     expect(g).toContain("Diogo Monteiro");
   });

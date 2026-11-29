@@ -20,7 +20,18 @@ export function jsonLd() {
           { "@type": "AdministrativeArea", name: "Distrito de Santarém" },
           { "@type": "AdministrativeArea", name: "Distrito de Lisboa" },
         ],
-        parentOrganization: { "@type": "Organization", name: LUCKYTARGET.nome, vatID: `PT${LUCKYTARGET.nif.replace(/\s/g, "")}`, address: LUCKYTARGET.morada },
+        parentOrganization: { "@id": `${SITE_URL}/#luckytarget` },
+      },
+      { "@type": "Organization", "@id": `${SITE_URL}/#luckytarget`, name: LUCKYTARGET.nome, vatID: `PT${LUCKYTARGET.nif.replace(/\s/g, "")}`, address: LUCKYTARGET.morada },
+      {
+        "@type": "Service",
+        name: "Programas à medida, inteligência artificial, redes e suporte, formação",
+        brand: { "@id": `${SITE_URL}/#dmcad` },
+        provider: { "@id": `${SITE_URL}/#luckytarget` },
+        areaServed: [
+          { "@type": "AdministrativeArea", name: "Distrito de Santarém" },
+          { "@type": "AdministrativeArea", name: "Distrito de Lisboa" },
+        ],
       },
     ],
   };
