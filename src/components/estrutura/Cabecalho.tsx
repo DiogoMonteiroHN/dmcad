@@ -14,11 +14,11 @@ const MENU = [
 export function Cabecalho() {
   return (
     <header className="mx-auto flex max-w-[1120px] flex-wrap items-center justify-between gap-x-3 sm:gap-x-6 gap-y-1 px-4 pb-1 pt-3 sm:px-6 sm:py-5">
-      <Link href="/" aria-label="DMCAD, início" className="flex flex-col no-underline">
-        <span className="text-[22px] leading-none sm:text-[26px]">
+      <Link href="/" aria-label="DMCAD do grupo HN Hit Nails, início" className="flex flex-col no-underline">
+        <span className="text-[1.375rem] leading-none sm:text-[1.625rem]">
           <Logotipo />
         </span>
-        <span className="mt-1 text-[12px] text-tinta-suave sm:text-[13px]">do grupo HN Hit Nails</span>
+        <span className="mt-1 text-[0.75rem] text-tinta-suave sm:text-[0.8125rem]">do grupo HN Hit Nails</span>
       </Link>
       <div className="order-2 sm:order-3">
         <BotaoMarcar pequeno />

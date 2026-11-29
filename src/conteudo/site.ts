@@ -1,4 +1,8 @@
 export const SITE_URL = "https://www.dmcad.pt";
+/** Data da última alteração de conteúdo, para o sitemap (mudar quando o texto das páginas mudar). */
+export const ATUALIZADO = "2026-11-29";
+/** Descrição da página inicial para o Google (até 155 caracteres). */
+export const DESCRICAO = "Programas à medida, IA, redes e formação para microempresas. No local nos distritos de Santarém e Lisboa; por videochamada para todo o país.";
 export const CAL_URL = "https://cal.com/diogo-monteiro-mjpwqx/30min";
 export const EMAIL = "ola@dmcad.pt";
 export const TELEFONE = "+351 927 243 450";

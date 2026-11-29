@@ -5,9 +5,9 @@ import { EMAIL, HN, LIVRO_DE_RECLAMACOES, LUCKYTARGET, TELEFONE, BELESSA, MADEIN
 export function Rodape() {
   return (
     <footer className="border-t border-linha">
-      <div className="mx-auto flex max-w-[1120px] flex-col gap-6 px-6 py-10 text-[15px] text-tinta-suave">
+      <div className="mx-auto flex max-w-[1120px] flex-col gap-6 px-6 py-10 text-[0.9375rem] text-tinta-suave">
         <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
-          <span className="text-[22px]">
+          <span className="text-[1.375rem]">
             <Logotipo longo={false} />
           </span>
           <a href={`mailto:${EMAIL}`} className="inline-flex min-h-11 items-center">{EMAIL}</a>

@@ -14,12 +14,12 @@ export function ComoTrabalho() {
       <ol className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-x-6 gap-y-8 p-0">
         {ETAPAS.map((e) => (
           <li key={e.n} className="flex flex-col gap-2 border-t-[3px] pt-5" style={{ borderTopColor: e.cor }}>
-            <span className="font-mono text-[20px] font-bold text-tinta">{e.n}</span>
-            <span className="text-[17px] leading-[1.6]">{e.t}</span>
+            <span className="font-mono text-[1.25rem] font-bold text-tinta">{e.n}</span>
+            <span className="text-[1.0625rem] leading-[1.6]">{e.t}</span>
           </li>
         ))}
       </ol>
-      <p className="m-0 max-w-[64ch] text-[17px] leading-[1.6] text-tinta-suave">Para a conversa basta trazeres uma ou duas tarefas que te tiram mais tempo, os programas que já usas e quantas pessoas trabalham contigo.</p>
+      <p className="m-0 max-w-[64ch] text-[1.0625rem] leading-[1.6] text-tinta-suave">Para a conversa basta trazeres uma ou duas tarefas que te tiram mais tempo, os programas que já usas e quantas pessoas trabalham contigo.</p>
     </section>
   );
 }

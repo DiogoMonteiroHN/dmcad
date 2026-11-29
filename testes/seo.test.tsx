@@ -44,3 +44,13 @@ describe("privacidade", () => {
     expect(html).toContain("direitos");
   });
 });
+
+describe("terceira revisão técnica", () => {
+  it("a descrição da página inicial cabe nos resultados de pesquisa (até 155 caracteres)", async () => {
+    const { DESCRICAO } = await import("@/conteudo/site");
+    expect(DESCRICAO.length).toBeLessThanOrEqual(155);
+  });
+  it("o sitemap usa uma data fixa, não a hora da construção", () => {
+    expect(new Set(sitemap().map((e) => String(e.lastModified)))).toEqual(new Set(["2026-11-29"]));
+  });
+});

@@ -60,6 +60,18 @@ const browser = await chromium.launch();
   await ctx.close();
 }
 
+{
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 740 } });
+  const p = await ctx.newPage();
+  for (const r of ROTAS) {
+    await p.goto(BASE + r);
+    await p.addStyleTag({ content: "html{font-size:200% !important}" });
+    const largura = await p.evaluate(() => document.documentElement.scrollWidth);
+    verificar(largura <= 360, `letra a 200%, 360px ${r}: sem deslizar para o lado (${largura})`);
+  }
+  await ctx.close();
+}
+
 await browser.close();
 if (falhas.length) { console.error(`\n${falhas.length} falha(s).`); process.exit(1); }
 console.log("\nTodos os testes de ecrã passaram.");

@@ -21,7 +21,7 @@ export const NOTAS: { texto: string; cor: keyof typeof CORES; dx: string; dy: st
 export function Secretaria() {
   return (
     <div className="secretaria" role="img" aria-label="Papéis espalhados numa secretária arrumam-se numa lista organizada">
-      <span className="font-mono text-[15px] text-tinta-suave">{"// a tua mesa, segunda-feira às 9h00"}</span>
+      <span className="font-mono text-[0.9375rem] text-tinta-suave"><span aria-hidden="true">{"// "}</span>{"a tua mesa, segunda-feira às 9h00"}</span>
       {NOTAS.map((n, i) => {
         const [c, t] = CORES[n.cor];
         const estilo = { "--dx": n.dx, "--dy": n.dy, "--r": n.r, "--c": c, "--t": t, "--d": `${i * 0.12}s` } as CSSProperties;
@@ -33,7 +33,7 @@ export function Secretaria() {
         );
       })}
       <span className="estado">
-        &gt; papelada arrumada <span className="ok">ok</span>
+        <span aria-hidden="true">&gt; </span>papelada arrumada <span className="ok">ok</span>
       </span>
     </div>
   );

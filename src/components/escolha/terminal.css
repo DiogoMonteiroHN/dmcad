@@ -1,9 +1,9 @@
 .terminal-escolha { border: 1px solid var(--linha); padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
-.terminal-escolha .escolha { text-align: left; min-height: 44px; font: 400 16px/1.4 var(--font-mono); color: var(--tinta); background: transparent; border: 1px solid var(--linha); border-radius: 4px; padding: 10px 12px; cursor: pointer; }
+.terminal-escolha .escolha { text-align: left; min-height: 44px; font: 400 1rem/1.4 var(--font-mono); color: var(--tinta); background: transparent; border: 1px solid var(--linha); border-radius: 4px; padding: 10px 12px; cursor: pointer; }
 .terminal-escolha .escolha:hover { border-color: var(--tinta); }
 .terminal-escolha .escolha[aria-pressed="true"] { background: var(--tinta); color: var(--fundo-elevado); border-color: var(--tinta); }
 .terminal-escolha .linha-saida { display: block; }
-.terminal-escolha .saida { min-height: 1px; font: 400 15px/1.7 var(--font-mono); color: var(--tinta); }
+.terminal-escolha .saida { min-height: 1px; font: 400 0.9375rem/1.7 var(--font-mono); color: var(--tinta); }
 .terminal-escolha .saida a { color: var(--chaveta); font-weight: 700; }
 @media (prefers-reduced-motion: no-preference) {
   .terminal-escolha .linha-saida { display: block; animation: digitar 0.5s steps(30) both; }

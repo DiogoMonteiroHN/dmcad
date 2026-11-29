@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Atkinson_Hyperlegible, Courier_Prime } from "next/font/google";
 import { SCRIPT_TEMA } from "@/lib/tema";
-import { SITE_URL } from "@/conteudo/site";
+import { DESCRICAO, SITE_URL } from "@/conteudo/site";
 import { openGraph } from "@/lib/partilha";
 import { PassarUtm } from "@/components/estrutura/PassarUtm";
 import { MiraCad } from "@/components/estrutura/MiraCad";
@@ -17,7 +17,7 @@ const texto = Atkinson_Hyperlegible({ weight: ["400", "700"], subsets: ["latin"]
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "DMCAD: programas à medida, IA, redes e formação para microempresas", template: "%s | DMCAD" },
-  description: "Diogo Monteiro ajuda microempresas a gastar menos tempo com papéis, computadores e tarefas repetidas. No local nos distritos de Santarém e Lisboa; por videochamada para todo o país.",
+  description: DESCRICAO,
   alternates: { canonical: "./" },
   openGraph: openGraph("/"),
 };

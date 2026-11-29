@@ -3,7 +3,7 @@ import { HN } from "@/conteudo/site";
 /** Nas páginas de departamento vai sem ligações, para não haver saídas a meio (spec §6.2). */
 export function LigacaoHN({ comLigacoes = true }: { comLigacoes?: boolean }) {
   return (
-    <p data-hn className="m-0 text-[16px] text-tinta-suave">
+    <p data-hn className="m-0 text-[1rem] text-tinta-suave">
       {comLigacoes ? (
         <>A DMCAD faz parte do grupo HN Hit Nails, o mesmo da loja <a href={HN.loja}>Hit Nails</a> e da <a href={HN.academy}>HN Hit Nails Academy</a>.</>
       ) : (

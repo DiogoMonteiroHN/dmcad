@@ -41,12 +41,12 @@ const SECCOES: { t: string; p: string[] }[] = [
 export default function Privacidade() {
   return (
     <main id="conteudo" className="mx-auto flex max-w-[760px] flex-col gap-8 px-6 py-16">
-      <h1 className="m-0 font-mono text-[clamp(30px,5vw,48px)] font-bold text-tinta">Privacidade</h1>
-      <p className="m-0 text-[15px] text-tinta-suave">Última atualização: 28 de novembro de 2026.</p>
+      <h1 className="m-0 font-mono text-[clamp(1.875rem,5vw,3rem)] font-bold text-tinta">Privacidade</h1>
+      <p className="m-0 text-[0.9375rem] text-tinta-suave">Última atualização: 28 de novembro de 2026.</p>
       {SECCOES.map((s) => (
         <section key={s.t} className="flex flex-col gap-3">
-          <h2 className="m-0 font-mono text-[22px] font-bold text-tinta">{s.t}</h2>
-          {s.p.map((p) => <p key={p} className="m-0 text-[17px] leading-[1.6]">{p}</p>)}
+          <h2 className="m-0 font-mono text-[1.375rem] font-bold text-tinta">{s.t}</h2>
+          {s.p.map((p) => <p key={p} className="m-0 text-[1.0625rem] leading-[1.6]">{p}</p>)}
         </section>
       ))}
     </main>

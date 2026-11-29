@@ -57,3 +57,14 @@ describe("segunda revisão de UX", () => {
     expect(renderToStaticMarkup(<QuemSou />)).not.toMatch(/translate-x-3/);
   });
 });
+
+describe("terceira revisão de UX", () => {
+  it("os sinais > e // e o cursor _ não são lidos pelos leitores de ecrã", () => {
+    const h = renderToStaticMarkup(<QuemSou />);
+    expect(h).toMatch(/<span aria-hidden="true" class="pisca/);
+    expect(h).toMatch(/aria-hidden="true"[^>]*>[\s\S]*o meu percurso/);
+  });
+  it("a caixa do percurso põe a etiqueta por cima no telemóvel", () => {
+    expect(renderToStaticMarkup(<QuemSou />)).toMatch(/data-percurso="[^"]*" class="flex flex-col/);
+  });
+});

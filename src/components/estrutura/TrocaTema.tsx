@@ -22,7 +22,7 @@ export function TrocaTema() {
   }
 
   return (
-    <button type="button" onClick={trocar} aria-label={tema === "ambar" ? "Mudar para ecrã claro" : "Mudar para ecrã escuro"} className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 whitespace-nowrap rounded-[4px] border border-linha px-2 font-mono text-[15px] text-tinta sm:px-3">
+    <button type="button" onClick={trocar} aria-label={tema === "ambar" ? "Mudar para ecrã claro" : "Mudar para ecrã escuro"} className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 whitespace-nowrap rounded-[4px] border border-linha px-2 font-mono text-[0.9375rem] text-tinta sm:px-3">
       <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" className="shrink-0"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M10 2 A8 8 0 0 1 10 18 Z" fill="currentColor" /></svg>
       <span className="hidden sm:inline">{tema === "ambar" ? "Ecrã claro" : "Ecrã escuro"}</span>
     </button>

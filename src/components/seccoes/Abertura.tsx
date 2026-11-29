@@ -15,12 +15,12 @@ export function Abertura() {
           </span>
         ))}
       </h1>
-      <p className="m-0 max-w-[60ch] text-[19px] leading-[1.55] sm:text-[21px]">{APRESENTACAO}</p>
+      <p className="m-0 max-w-[60ch] text-[1.1875rem] leading-[1.55] sm:text-[1.3125rem]">{APRESENTACAO}</p>
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
         <BotaoMarcar texto="Marcar conversa de 30 minutos" />
-        <p className="m-0 text-[15px] text-tinta-suave">{NOTA_MARCAR}</p>
+        <p className="m-0 text-[0.9375rem] text-tinta-suave">{NOTA_MARCAR}</p>
       </div>
-      <p className="m-0 max-w-[62ch] text-[17px] leading-[1.6] text-tinta-suave">{O_QUE_FACO}</p>
+      <p className="m-0 max-w-[62ch] text-[1.0625rem] leading-[1.6] text-tinta-suave">{O_QUE_FACO}</p>
       <TerminalEscolha />
     </section>
   );
