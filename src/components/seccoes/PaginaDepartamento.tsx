@@ -18,7 +18,7 @@ function Figura({ slug }: { slug: Departamento["slug"] }) {
 export function PaginaDepartamento({ d }: { d: Departamento }) {
   const belessa = d.slug === "belessa";
   return (
-    <main>
+    <main id="conteudo">
       <section data-cor={d.cor}>
         <div className="mx-auto flex max-w-[1120px] flex-col items-start gap-6 px-6 py-16 sm:py-20">
           <h1 className="m-0 max-w-[22ch] font-mono text-[clamp(30px,5vw,60px)] font-bold leading-[1.08] text-tinta">{d.titulo}</h1>

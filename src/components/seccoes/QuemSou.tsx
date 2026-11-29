@@ -3,8 +3,7 @@ import { Titulo } from "./Titulo";
 export function QuemSou() {
   return (
     <section className="mx-auto flex max-w-[1120px] flex-wrap items-start gap-x-14 gap-y-10 px-6 pb-24">
-      <div className="relative w-full max-w-[300px] flex-[0_1_300px]">
-        <div data-cor="encarnado" aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3" />
+      <div data-cor="encarnado" className="w-full max-w-[300px] flex-[0_1_300px] p-3">
         {/* eslint-disable-next-line @next/next/no-img-element -- export estático, a imagem já vem otimizada */}
         <img loading="lazy" decoding="async" src="/diogo.jpg" alt="Diogo Monteiro" width={720} height={959} className="relative block h-auto w-full" />
       </div>

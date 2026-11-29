@@ -7,6 +7,11 @@ export function coordenadas(x: number, y: number): string {
   return `x ${f(x)}  y ${f(y)}`;
 }
 
+/** A mira só aparece sobre os desenhos (planta, rede, mesa, peça), para nunca tapar texto nem botões. */
+export function sobreDesenho(el: Element | null): boolean {
+  return !!el?.closest(".planta, .rede, .secretaria, .palco");
+}
+
 /** Mira de desenho técnico que acompanha o rato. Só com rato e sem movimento reduzido; não bloqueia cliques. */
 export function MiraCad() {
   const [ativa, setAtiva] = useState(false);
@@ -33,7 +38,7 @@ export function MiraCad() {
     const mover = (e: PointerEvent) => {
       x = e.clientX;
       y = e.clientY;
-      if (mira.current) mira.current.style.opacity = "1";
+      if (mira.current) mira.current.style.opacity = sobreDesenho(e.target as Element) ? "1" : "0";
       if (!quadro) quadro = requestAnimationFrame(desenhar);
     };
     const sair = () => {

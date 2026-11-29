@@ -6,7 +6,7 @@ import { BotaoMarcar } from "@/components/marca/BotaoMarcar";
 
 export default function NaoEncontrada() {
   return (
-    <main className="mx-auto flex max-w-[760px] flex-col items-start gap-6 px-6 py-24">
+    <main id="conteudo" className="mx-auto flex max-w-[760px] flex-col items-start gap-6 px-6 py-24">
       <p className="m-0 font-mono text-[15px] text-tinta-suave">{"// erro 404"}</p>
       <h1 className="m-0 font-mono text-[clamp(30px,5vw,48px)] font-bold text-tinta">Esta página não existe.</h1>
       <p className="m-0 text-[18px] leading-[1.6]">O endereço pode estar mal escrito, ou a página mudou de sítio.</p>

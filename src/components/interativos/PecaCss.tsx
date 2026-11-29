@@ -22,7 +22,7 @@ export function PecaCss() {
           ))}
         </div>
       </div>
-      <button type="button" className="botao-figura" onClick={() => setVez(vez + 1)}>
+      <button type="button" className="botao-figura so-com-movimento" onClick={() => setVez(vez + 1)}>
         Imprimir a peça
       </button>
     </div>

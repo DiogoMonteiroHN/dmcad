@@ -50,7 +50,7 @@ a.botao:hover { text-decoration: underline; text-underline-offset: 4px; }
 .botao-pequeno { font-size: 14px; padding: 8px 12px; white-space: nowrap; }
 @media (min-width: 640px) { .botao-pequeno { font-size: 16px; padding: 10px 16px; } }
 
-.dep[data-escolhido] { outline: 3px solid var(--chaveta); outline-offset: -8px; }
+.dep[data-escolhido] { outline: 3px dashed var(--chaveta); outline-offset: -14px; }
 
 /* Foco visível dentro dos blocos de cor (o contorno fica por dentro, na cor do texto do bloco). */
 [data-cor]:focus-visible { outline: 3px solid var(--tinta); outline-offset: -8px; }
@@ -59,7 +59,7 @@ main p a, .ligacao-texto { text-decoration: underline; text-underline-offset: 3p
 
 /* Mira de desenho técnico no rato (MiraCad). */
 .mira { position: fixed; left: 0; top: 0; z-index: 60; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; }
-.mira-h, .mira-v { position: absolute; background: var(--chaveta); }
+.mira-h, .mira-v { position: absolute; background: var(--tinta); }
 .mira-h { left: -18px; top: 0; width: 36px; height: 1px; }
 .mira-v { left: 0; top: -18px; width: 1px; height: 36px; }
 .mira-texto { position: absolute; left: 14px; top: 12px; white-space: nowrap; font: 400 12px/1 var(--font-mono); color: var(--tinta); background: var(--fundo-elevado); border: 1px solid var(--linha); padding: 3px 5px; }
@@ -82,3 +82,7 @@ main p a, .ligacao-texto { text-decoration: underline; text-underline-offset: 3p
     @keyframes cota-desenhar { from { transform: scaleX(0); } }
   }
 }
+
+/* Saltar para o conteúdo: só aparece com o foco do teclado. */
+.saltar { position: absolute; left: 16px; top: -60px; z-index: 70; background: var(--acao); color: var(--sobre-acao); font: 700 16px/1.2 var(--font-mono); padding: 12px 16px; border-radius: 10px; }
+.saltar:focus { top: 12px; color: var(--sobre-acao); }

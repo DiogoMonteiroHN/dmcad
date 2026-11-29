@@ -1,5 +1,6 @@
 import { Abertura } from "@/components/seccoes/Abertura";
 import { Secretaria } from "@/components/seccoes/Secretaria";
+import { ComecarQuandoVisivel } from "@/components/seccoes/ComecarQuandoVisivel";
 import { LigacaoHN } from "@/components/seccoes/LigacaoHN";
 import { Frases } from "@/components/seccoes/Frases";
 import { Departamentos } from "@/components/seccoes/Departamentos";
@@ -18,14 +19,16 @@ import { EscolhaProvider } from "@/components/escolha/EscolhaProvider";
 
 export default function Inicio() {
   return (
-    <main>
+    <main id="conteudo">
       <EscolhaProvider>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd()) }} />
       <Abertura />
       <div className="com-fio">
         <Fio />
         <div className="mx-auto flex max-w-[1120px] flex-col gap-4 px-6 pb-16">
-          <Secretaria />
+          <ComecarQuandoVisivel>
+            <Secretaria />
+          </ComecarQuandoVisivel>
           <LigacaoHN />
         </div>
         <div className="mx-auto max-w-[1120px] px-6 pb-20">

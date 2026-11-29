@@ -1,8 +1,8 @@
 .figura-passo { border: 1px solid var(--linha); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
 .botao-figura { align-self: flex-start; min-height: 44px; font: 700 16px/1.2 var(--font-mono); background: transparent; color: var(--tinta); border: 2px solid var(--tinta); border-radius: 10px; padding: 10px 16px; cursor: pointer; }
 .botao-figura[aria-pressed="true"] { background: var(--tinta); color: var(--fundo-elevado); }
-.falso { display: inline-block; font: 700 14px/1 var(--font-mono); padding: 9px 12px; border-radius: 10px; border: 2px solid var(--tinta); color: var(--tinta); }
-.falso-cheio { background: var(--tinta); color: var(--fundo-elevado); }
+.falso { display: inline-block; font: 400 13px/1 var(--font-mono); padding: 6px 9px; border-radius: 4px; border: 1px dashed var(--tinta-suave); color: var(--tinta-suave); }
+.falso-cheio { border-style: solid; }
 .rede .ligacao { stroke: var(--tinta-suave); stroke-width: 2; fill: none; }
 .rede .traco { fill: none; stroke: var(--tinta); stroke-width: 2.5; }
 .rede .rotulo { fill: var(--tinta); font: 400 15px var(--font-mono); }
@@ -28,4 +28,7 @@
 }
 @media (max-width: 640px) {
   .rede .rotulo { font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .so-com-movimento { display: none; }
 }

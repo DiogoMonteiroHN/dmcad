@@ -40,7 +40,7 @@ const SECCOES: { t: string; p: string[] }[] = [
 
 export default function Privacidade() {
   return (
-    <main className="mx-auto flex max-w-[760px] flex-col gap-8 px-6 py-16">
+    <main id="conteudo" className="mx-auto flex max-w-[760px] flex-col gap-8 px-6 py-16">
       <h1 className="m-0 font-mono text-[clamp(30px,5vw,48px)] font-bold text-tinta">Privacidade</h1>
       <p className="m-0 text-[15px] text-tinta-suave">Última atualização: 28 de novembro de 2026.</p>
       {SECCOES.map((s) => (

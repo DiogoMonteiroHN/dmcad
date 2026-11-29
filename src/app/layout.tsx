@@ -7,6 +7,7 @@ import { PassarUtm } from "@/components/estrutura/PassarUtm";
 import { MiraCad } from "@/components/estrutura/MiraCad";
 import { Estatisticas } from "@/components/estrutura/Estatisticas";
 import { Cabecalho } from "@/components/estrutura/Cabecalho";
+import { SaltarConteudo } from "@/components/estrutura/SaltarConteudo";
 import { Rodape } from "@/components/estrutura/Rodape";
 import "./globals.css";
 
@@ -28,6 +29,7 @@ export default function Raiz({ children }: { children: React.ReactNode }) {
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_TEMA }} />
       </head>
       <body>
+        <SaltarConteudo />
         <Cabecalho />
         {children}
         <Rodape />
